@@ -1,0 +1,2 @@
+/home/user/soxl-research/research/tools/own_lab_m.py:54: RuntimeWarning: Mean of empty slice
+  out.append(dict(v=np.nanmean(V[i - 20:i], axis=0), rg=np.nanmean(RG[i - 20:i], axis=0)))

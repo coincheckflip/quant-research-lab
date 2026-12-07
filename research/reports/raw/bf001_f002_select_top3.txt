@@ -1,0 +1,1 @@
+combine() 은 매매마다 t_in·t_out 이 필요합니다.

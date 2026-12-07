@@ -1,0 +1,4 @@
+﻿period,evaluation,paired_events,target5_mean_R,target5_sum_R,runner_mean_R,runner_sum_R,paired_mean_difference_R,paired_sum_difference_R,partial_target_count
+development,counterfactual_selected_events_without_position_constraints,5390,0.006305277753027466,33.98544708881804,0.012267476201610587,66.12169672668107,0.0059621984485831205,32.13624963786302,322
+validation,counterfactual_selected_events_without_position_constraints,4785,-0.0247538470366806,-118.44715807051666,-0.025733944563329687,-123.13692473553255,-0.0009800975266490888,-4.68976666501589,463
+holdout,counterfactual_selected_events_without_position_constraints,3332,-0.01681235957712048,-56.01878211096543,-0.021671603615306713,-72.20978324620197,-0.004859244038186236,-16.191001135236537,312

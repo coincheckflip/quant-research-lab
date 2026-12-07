@@ -1,0 +1,1 @@
+전진 시험 중인 후보가 없습니다. 트랙 E 통과가 나오면: python3 research/forward.py pick

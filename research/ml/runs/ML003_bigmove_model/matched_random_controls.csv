@@ -1,0 +1,4 @@
+﻿model,quantile,target_added_trades,replications,median_random_sum_R,p95_random_sum_R,random_at_least_model_share
+ridge,0.5,206,500,-6.714362707359147,7.324515234900267,0.044
+logistic_move_ev,0.5,217,500,-11.947372331886097,-0.6345499907993096,0.856
+tree_d2,0.5,211,500,-7.1115905885538035,8.061656169751307,0.264

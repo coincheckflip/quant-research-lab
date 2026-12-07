@@ -1,0 +1,2 @@
+model,period,primary_cost_pct,control,bucket_minutes,replicates,candidate_events_selected_actual,candidate_events_selected_control,actual_incremental_trades,actual_incremental_sum_R,control_median_incremental_trades,control_median_incremental_sum_R,control_p95_incremental_sum_R,plus1_p_control_ge_actual,baseline_trades_in_mix,dropped_session_days_build
+ridge,hold,0.08,random candidate ranks within side x 30-minute bucket,30,20000,2099,2099,331,19.442324088800095,321.0,-16.586827424359115,18.766030746712644,0.046597670116494176,15,6

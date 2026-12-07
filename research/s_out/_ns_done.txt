@@ -1,0 +1,4 @@
+soxx rc=0 17:18:06
+soxl rc=0 17:18:06
+rand soxx rc=0 17:22:37
+rand soxl rc=0 17:22:38

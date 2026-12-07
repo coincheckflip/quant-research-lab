@@ -1,0 +1,4 @@
+﻿period,policy,baseline_trades,combined_trades,delta_q025_R,delta_q975_R,delta_positive_share
+development,half5_runner3,11,270,-38.718148702560114,19.288071902417308,0.2623
+validation,half5_runner3,12,267,-0.2703607016577052,66.89675862657323,0.97435
+holdout,half5_runner3,14,186,-18.268258096663345,27.81218715927995,0.6997

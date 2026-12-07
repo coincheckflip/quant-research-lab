@@ -1,0 +1,9 @@
+{"id": "d001_pc_union_tp3", "sha": "235a8dddc0094033124436dd52f291525dacf7772a9aa207ce59ee01d57f67cf", "at": "2026-10-03T04:59:55", "note": "② ∪ 전일종가 추세, 익절 3%"}
+{"id": "d002_pc_peak_union_tp3", "sha": "c17e05fb6ec8e3939449e9aa3ba53e6f1de5139b690f56c7ef8542f411cdcb13", "at": "2026-10-03T04:59:55", "note": "② ∪ 전일종가 ∪ peak, 익절 3%"}
+{"id": "d003_pc_union_tp3_x2", "sha": "7f4cd946d2c37849fdb010376114c80f7a0c2e45c678213c626b975a401d3f11", "at": "2026-10-03T04:59:55", "note": "d001 + 하루 2회"}
+{"id": "d004_pc_union_atr_exit", "sha": "1c7e1869dd2c584235a889961b6126e6f51317ec7f2ddb870521dd326d49ca8e", "at": "2026-10-03T04:59:55", "note": "d001 + 변동성 비례 손절·익절"}
+{"id": "d005_pc_union_allday", "sha": "9f46cdf6bedbbf10595adca5f0fa01751a681ecd53221b2d9224d59901a5d001", "at": "2026-10-04T02:36:39", "note": "시간대 넓히기 (사용자 결정 10/4)"}
+{"id": "d006_premarket_plus_d001", "sha": "deef0e7df714e438523cbf7ad0ff21c6db6d51f2829cbbddce9f3c5051557707", "at": "2026-10-04T02:36:39", "note": "시간대 넓히기 (사용자 결정 10/4)"}
+{"id": "d007_premarket_plus_allday", "sha": "21e5cf7f0a6ad31b9124f5e1895d87dad613d4ded186e340c3476e6eb72b2383", "at": "2026-10-04T02:36:40", "note": "시간대 넓히기 (사용자 결정 10/4)"}
+{"id": "d008_pre0900_rth1300", "sha": "d964ff4f975fcc7746ad28423ed4b990e17646884d4aa309e899741d3bebe055", "at": "2026-10-04T02:39:55", "note": "사용자 지정 시간대"}
+{"id": "k001_kiwoom_grid", "sha": "ddd2ce6f29612f0ef5159feadee3431a4817015f8aab161d4a4919b20ffb31e1", "at": "2026-10-04T04:26:32", "note": "키움 지표 조합 336개 (사용자 지표, 엄격 기준)"}

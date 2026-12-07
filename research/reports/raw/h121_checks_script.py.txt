@@ -1,0 +1,52 @@
+import sys, importlib.util, statistics as st
+from datetime import timedelta, date
+sys.path.insert(0, "research")
+import harness as H, lib_h as LH, lib_ta as T, h_common as C
+
+def load(name):
+    spec = importlib.util.spec_from_file_location(name, f"research/tests/{name}.py")
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+
+orig = LH.trade_limit
+PEN = 0.0
+
+def tl_pen(b1, d, m_place, side, limit, valid=30, **kw):
+    """체결 보수화: 지정가를 PEN 만큼 '관통'해야 체결(저가 ≤ limit·(1−PEN)), 체결가는 limit."""
+    if PEN == 0:
+        return orig(b1, d, m_place, side, limit, valid=valid, **kw)
+    t0 = T.t_utc(d, m_place); t_end = t0 + timedelta(minutes=valid)
+    need = limit * (1 - side * PEN)
+    for i, x in enumerate(b1):
+        t, o, h, l, c, v = x
+        if t < t0: continue
+        if t >= t_end or t >= T.t_utc(d, T.LAST_ENTRY_M): break
+        if (side > 0 and l <= need) or (side < 0 and h >= need):
+            # 이 분부터 original 이 체결되도록, 'limit' 은 그대로 두되 해당 분 이후만 보게 m_place 를 옮긴다
+            mm = int((t - T.t_utc(d, 0)).total_seconds() // 60)
+            return orig(b1, d, mm, side, limit, valid=valid, **kw)
+    return None
+LH.trade_limit = tl_pen
+
+def runper(name, a, b, pen=0.0):
+    global PEN
+    PEN = pen
+    m = load(name)
+    by, days = H.data("old") if a < date(2025, 4, 1) else H.data("oos")
+    tr = []
+    for d in days:
+        if a <= d <= b:
+            r = m.day_trades(by, d)
+            if r: tr += r if isinstance(r, list) else [r]
+    return tr
+
+def s(tr):
+    R = [t["R"] for t in tr]
+    return f"{len(R)}회 합계 {sum(R):+.1f}R 평균 {st.mean(R):+.2f}R" if R else "0회"
+
+if __name__ == "__main__":
+    for name in ["h121_pb_allday_limit", "h113_pb_limit2", "h118_d001_limit"]:
+        o = runper(name, date(2025, 4, 1), date(2026, 9, 22), 0.0)
+        p5 = runper(name, date(2025, 4, 1), date(2026, 9, 22), 0.0005)
+        p10 = runper(name, date(2025, 4, 1), date(2026, 9, 22), 0.001)
+        pre = runper(name, date(2024, 10, 1), date(2025, 3, 31), 0.0)
+        print(f"{name}\n  oos 기본 {s(o)}\n  관통 0.05% 필요 {s(p5)}\n  관통 0.10% 필요 {s(p10)}\n  판정 전 구간 2024-10~2025-03(참고, 50일선 예열로 12월부터) {s(pre)}")

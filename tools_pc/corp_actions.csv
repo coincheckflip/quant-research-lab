@@ -1,0 +1,49 @@
+sym,date,action,ratio,note
+AAPL,2020-08-31,split,4,
+AMZN,2022-06-06,split,20,
+AVGO,2024-07-15,split,10,
+CRWD,2026-07-02,split,4,"내 지식 이후(2026-07), 갭 4.03·거래량 3.4배로 판단"
+CVNA,2026-05-08,split,5,"내 지식 이후, 갭 4.96·거래량 3.4배로 판단"
+GOOGL,2022-07-18,split,20,
+KLAC,2026-06-12,split,10,"내 지식 이후, 갭 10.1·거래량 13.8배로 판단"
+LRCX,2024-10-03,split,10,
+MARA,2019-04-08,split,0.25,"1:4 역분할"
+MCHP,2021-10-13,split,2,
+MSTR,2024-08-08,split,10,
+NFLX,2025-11-17,split,10,
+NOW,2025-12-18,split,5,
+NVDA,2021-07-20,split,4,
+NVDA,2024-06-10,split,10,
+PANW,2022-09-14,split,3,
+PANW,2024-12-16,split,2,
+SHOP,2022-06-29,split,10,
+SMCI,2024-10-01,split,10,
+SMH,2023-05-05,split,2,
+SOXL,2021-03-02,split,15,
+SOXX,2024-03-07,split,3,
+SOXS,2019-06-28,split,0.1,역분할
+SOXS,2020-08-28,split,0.1,역분할
+SOXS,2022-03-28,split,0.1,역분할
+SOXS,2024-04-15,split,0.1,역분할
+SOXS,2026-03-05,split,0.05,"1:20 역분할, 내 지식 이후"
+SOXS,2026-07-15,split,0.1,"역분할, 내 지식 이후"
+SQQQ,2019-05-24,split,0.25,역분할
+SQQQ,2020-08-18,split,0.2,역분할
+SQQQ,2022-01-13,split,0.2,역분할
+SQQQ,2024-11-07,split,0.2,역분할
+SQQQ,2025-11-20,split,0.2,역분할
+TQQQ,2018-05-24,split,3,
+TQQQ,2021-01-21,split,2,
+TQQQ,2022-01-13,split,2,
+TQQQ,2025-11-20,split,2,
+TSLA,2020-08-31,split,5,
+TSLA,2022-08-25,split,3,
+TTD,2021-06-17,split,10,
+XLE,2025-12-05,split,2,
+XLK,2025-12-05,split,2,
+DELL,2021-11-02,price_only,1.9677,"VMware 분사(분할 아님) — 가격만 보정, 거래량 그대로"
+COHR,2022-09-08,cut_before,,"그 전 COHR = 다른 회사(옛 Coherent Inc). II-VI가 이날부터 COHR"
+SMCI,2020-01-14,cut_before,,"그 전은 장외 거래 시기, 데이터 띄엄띄엄"
+META,2022-06-09,cut_before,,"그 전 META = 다른 ETF. 그 전 기간은 FB 파일로 이어 붙임"
+FB,2022-06-09,cut_after,,"이날부터 META. 그 뒤 FB = 다른 종목"
+META,2022-06-09,stitch_from,FB,"META 앞에 FB(2022-06-08까지)를 붙임"

@@ -1,0 +1,14 @@
+﻿parameter,value
+intercept,-1.8159288863375567
+target_first_training_rate,0.14516129032258066
+mean_R_target_first_train,1.9680000000000015
+mean_R_other_train,-0.33949695920471784
+break_even_probability,0.1471278035060665
+ridge_alpha,10.0
+purged_train_direction_rows,124
+weight_follow_alignment,-0.024373345727032057
+weight_abs_ret30,0.0022540446865143985
+weight_log_volume_multiple,0.15173992344386725
+weight_actual_side,-0.13264720726957965
+weight_side_vwap_dist,-0.2406071768652557
+weight_side_clv30,-0.07217904647990385

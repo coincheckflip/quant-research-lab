@@ -1,0 +1,340 @@
+{"id": "h001_a1_second_signal", "sha": "547ac83a472b46f7011b40f6a1e4ab7c106f8fb1312f46ab5780c4b998f16bee", "at": "2026-10-02T18:52:18", "note": "A1 같은 날 두 번째 ② 신호 허용(최대 2회)"}
+{"id": "h002_a2_late_window", "sha": "41546b819113237f9669cfd814d260beb8ccafb22ec5fb773e9614d1d1589a48", "at": "2026-10-02T18:52:19", "note": "A2 신호 시간 14:00까지 연장(마감 전 청산)"}
+{"id": "h003_a4_two_bars", "sha": "c24fe1cad66560c31b3bea88155a6679a1c23604e06f9e8688a18b5e71a6d694", "at": "2026-10-02T18:52:19", "note": "A4 VWAP 위 2봉"}
+{"id": "h004_d1_rsi_union", "sha": "c70d016fdc117e66d6f5685cd36032e58b53895b1da5908ec346a49ef3d6a479", "at": "2026-10-02T18:52:19", "note": "D1 ② ∪ RSI40 회복 추세 눌림"}
+{"id": "h005_c1_move15_tp2", "sha": "3d5388016dc67f6bb310c4882f6246f107c4afc8e5e5c7be11ff2c308981b3af", "at": "2026-10-02T18:55:00", "note": "C1 시가대비1.5%+익절2%"}
+{"id": "h006_c2_a1_tp2", "sha": "ac6b475b8027c3bf80bb0b532da3401f7ca23285904d83d2268d4fd40fdb6167", "at": "2026-10-02T18:55:00", "note": "C2 하루2회+익절2%"}
+{"id": "h007_a1_a4_tp2", "sha": "2757f1128cd6ed6eec66daf1546126234c7de3a8d8ff1548cbcbc9b571949c1e", "at": "2026-10-02T18:55:00", "note": "A1+A4+익절2%"}
+{"id": "h008_early_t0_15_tp2", "sha": "7629bc9d7923d221638d0b21419f2e642b1e2665f600eb649b034a09132386e0", "at": "2026-10-02T18:55:00", "note": "t0=15+익절2%"}
+{"id": "h009_a3_3min_tp2", "sha": "60323a251a2614758335c5148f558467678a55500339f83f9779af52f9804141", "at": "2026-10-02T18:57:25", "note": "A3 3분봉 ②+익절2%"}
+{"id": "h010_a3_3min_a1_tp2", "sha": "2d92d9a40cc830d9b30534e3c02a91ccd31ddfc5a8b1f0d839ec3505490f0f2c", "at": "2026-10-02T18:57:25", "note": "3분봉 ②+익절2%+하루2회"}
+{"id": "h011_peak_anchor_tp2", "sha": "befd153e4174acb9c135e52007d14ab74a17bbb75c2b4c6db40921a705fbcebe", "at": "2026-10-02T18:57:25", "note": "추세 anchor=peak+익절2%"}
+{"id": "h012_pc_union_tp2", "sha": "d0419753aac2a8122b379446dd4fe0882e239206f9f34e32a990317667129135", "at": "2026-10-02T18:57:26", "note": "시가∪전일종가 기준 추세+익절2%"}
+{"id": "h013_d2_bb_mid_union", "sha": "fc8c9b5a8bca28b5f24ab0240cbc80bb0c3cf74d2068e95e59a46dc4819c9774", "at": "2026-10-02T19:00:41", "note": "D2 ②∪BB(20)중심선 눌림+익절2%"}
+{"id": "h014_d3_pdh_support_union", "sha": "3a8f413a79eb5d2703d882e466ad8608cc1f6df270464be7daac0f3caac7807d", "at": "2026-10-02T19:00:41", "note": "D3 ②∪전일고저 재접촉 지지+익절2%"}
+{"id": "h015_d4_market_confirm", "sha": "24c0ee11e37abeb8cae5e73e228b3c78bcf36139a5fc8ef6b8287848717b44c8", "at": "2026-10-02T19:00:41", "note": "D4 QQQ·NVDA VWAP 확인+1.5%+익절2%"}
+{"id": "h016_e2_early_only_loose", "sha": "a57a335cc00ccf65afa4270f098a655043858d5e2886b49fc3f253892c4bde21", "at": "2026-10-02T19:00:42", "note": "E2 ≤11:30+완화+2회+익절2%"}
+{"id": "h017_a1_d3_union_tp2", "sha": "f193562a0ebedff2c213026273bdcf8dfc953817c7eeb240226534c4b3ca1e35", "at": "2026-10-02T19:03:26", "note": "A1+D3 합집합+익절2%"}
+{"id": "h018_d3_three_levels_tp2", "sha": "e87878df78cc747f126425f0f8fd5a617cbfa3ffcb54a1d8f6097584296f4cd6", "at": "2026-10-02T19:03:27", "note": "D3 전일 고·종·저 3가격+익절2%"}
+{"id": "h019_b4_voltp_a1_d3", "sha": "8157eed833fc1edf851b348e6f15603edae7f4f37576635bbd68a4c22e7d23fb", "at": "2026-10-02T19:03:27", "note": "B4 h017 진입+변동성비례 익절0.35"}
+{"id": "h021_b1_tp25", "sha": "d38ab4d9dbb43aa384571f41c2bac141b783524e565bdc8a4261e1c22d58b717", "at": "2026-10-02T19:25:06", "note": "B1 ② + 익절 +2.5%"}
+{"id": "h022_b2_trail", "sha": "7c37e62ebe2e2a8e29abfc8ce1f6844e943ed9aef7d9460ce421fd7f530ab831", "at": "2026-10-02T19:25:06", "note": "B2 ② + 트레일링(+1.5R 뒤 최고가−1R) 익절 3%"}
+{"id": "h023_c1_close_momentum", "sha": "e127ea14221e64ca11c844430316ba35b2650d717368703b0f6d0fc339d1a29d", "at": "2026-10-02T19:25:06", "note": "C1 장 마감 모멘텀(±1%, 15:30 진입)"}
+{"id": "h024_c2_pm_pullback", "sha": "4d4effd55b90ab46e1bd17ba62402923e43ae72934732ac2548edae2d09fabe6", "at": "2026-10-02T19:25:06", "note": "C2 오후 14:15~15:15 VWAP 눌림(시가 ±3%, 익절 2%)"}
+{"id": "h025_b3_voltp_clamp", "sha": "22c932d3184be59dbe96120524b38575b4a53608c4153377805a678e66228ea6", "at": "2026-10-02T19:27:47", "note": "B3 변동성 비례 익절 0.35×20일 고저폭, 1.5~4% 클램프"}
+{"id": "h026_b4_split_tp", "sha": "1be615b69b97913ea9a6e013d8657cbeb747fc5ee33ce894e9c465b154babe2c", "at": "2026-10-02T19:27:47", "note": "B4 분할 익절 절반 1.5% 나머지 3%"}
+{"id": "h027_c3_gap_fade", "sha": "f71a4e3fa91ddbfbb54ca05ebba678795212b9b76b49d3a101756ea2134f80ea", "at": "2026-10-02T19:27:47", "note": "C3 큰 갭 메우기"}
+{"id": "h028_c4_crash_pm_bounce", "sha": "ed8d3c480ba723602d28201aff23dd7f1da8e507983b659e241f37f0d7c8daf4", "at": "2026-10-02T19:27:47", "note": "C4 급락일 오후 평균회귀"}
+{"id": "h029_b5_struct_stop", "sha": "9483723c10d3072d851158694fbd1aee2058b1cbc1ead86a8b07b01eb0966607", "at": "2026-10-02T19:30:09", "note": "B5 구조 손절 VWAP-0.5% vs 눌림 봉 저점 중 가까운 쪽"}
+{"id": "h030_b6_hold60_tp25", "sha": "71fce8dd9f10a6819d356632b54cbfacf4acd645c9eff552944ee419d53b5494", "at": "2026-10-02T19:30:09", "note": "B6 60분 청산 + 익절 2.5%"}
+{"id": "h031_c5_qqq_lead", "sha": "9bc1905e505f8475f8e06127395d1f049694c42b5f73f8fae83cc553e9de1c01", "at": "2026-10-02T19:30:09", "note": "C5 QQQ 선행"}
+{"id": "h032_b7_tp_1r", "sha": "d783d23cdcea800cfd3a098eb78adfd716be5da231108209d49ae3903af8cbc4", "at": "2026-10-02T19:33:47", "note": "B7 ② + 익절 1.0R"}
+{"id": "h033_c6_volume_spike", "sha": "682fa2b0d2d64b6aadc6b4e6793874163509405db6b045de807b8173b7876e4a", "at": "2026-10-02T19:33:47", "note": "C6 거래량 3배 급증 방향 봉 추종"}
+{"id": "h034_c7_vwap_reclaim", "sha": "9480f00675e94dfecd82aa04db448ff66c650fbf02fbccbe5ca2080fa5aaf672", "at": "2026-10-02T19:33:48", "note": "C7 추세일 VWAP 가짜 이탈 되찾기"}
+{"id": "h035_c8_first30_last30", "sha": "dc0a34a9abf4f1d8fb6b70c8fd6f0e5fc51a9057155ee510641a8d9774f28297", "at": "2026-10-02T19:33:48", "note": "C8 첫 30분 수익률 → 마지막 30분"}
+{"id": "h036_b8_fixed_stop25", "sha": "3de83fa340419141421fae47884629c2b80d62b8ec40aa0e8170fd8f6e4743d9", "at": "2026-10-02T19:36:43", "note": "B8 손절 2.5% 고정"}
+{"id": "h037_b9_dayextreme_tp", "sha": "516451d1da5d50e46bf05830d809a53a82d2c42bd7326a616d7eac29a3f8a0eb", "at": "2026-10-02T19:36:43", "note": "B9 당일 고점 재도달 익절"}
+{"id": "h038_c9_open_flush_reversion", "sha": "477186368be827ccced7f078a9e3aff244a18f0aabc1704f9a83480e8b8f1d54", "at": "2026-10-02T19:36:43", "note": "C9 개장 과열 반전 VWAP 되찾기"}
+{"id": "h039_b10_atr_stop_1r", "sha": "df3979214661e7097ccdac67c949b6468a354ef7eb5bf8b685852d2a4bd71f1f", "at": "2026-10-02T19:38:39", "note": "B10 ATR 손절 + 1R 익절"}
+{"id": "h040_c10_nvda_signal", "sha": "89947adb307c415c63ecd85e35fe8313231ea7e8c5ad8a053d83d2bb891a8946", "at": "2026-10-02T19:38:39", "note": "C10 NVDA ② 신호로 SOXL 진입"}
+{"id": "h041_c11_pm_purity", "sha": "35ea9a72a84acad86236b62169b248beda6a7689da9140b2490b403c30acffdb", "at": "2026-10-02T19:40:26", "note": "C11 오후 VWAP 순수 추세 지속"}
+{"id": "h042_c12_am_purity", "sha": "7096d7241a7e6f7cf04d0efeeb67e653d1d0b3d884c4c97a6530fdd9993e0c25", "at": "2026-10-02T19:40:26", "note": "C12 오전 VWAP 순수 추세 추종"}
+{"id": "h043_d1_pre_union_tp3", "sha": "d8229128eba8029d849fa960daebd7007e523cdf4a859293535b6f94079d2472", "at": "2026-10-03T17:12:52", "note": "D 묶음13"}
+{"id": "h044_d2_pc0900_union_tp3", "sha": "53bc192d28dcc8391830d072cc6ee9386cf4625a3e860ff3c544dbac2629881a", "at": "2026-10-03T17:12:52", "note": "D 묶음13"}
+{"id": "h045_d4_d001_tp25", "sha": "6c61a4e2d40a353eec8a3181e053c4cb71e3247be8ff8d3c790d9409c08a1513", "at": "2026-10-03T17:12:52", "note": "D 묶음13"}
+{"id": "h046_d3_qqq_union_tp3", "sha": "65ce559731097c28f7bd9089fe248051292b267941534425351d31a2ea481715", "at": "2026-10-03T17:15:20", "note": "D 묶음14"}
+{"id": "h047_d5_d001_hold180", "sha": "4ccad746b1f3d8155f17718ef8ff0774a94ed995b00006bc9f9474bd67bb6849", "at": "2026-10-03T17:15:20", "note": "D 묶음14"}
+{"id": "h048_d6_reentry_after_stop", "sha": "f3a1ce617301ce30370d272f26ceb42d49926b80ce3d09fe60676797b0b7c655", "at": "2026-10-03T17:15:20", "note": "D 묶음14"}
+{"id": "h049_d7_pm_pullback_union", "sha": "26e551710254fd6f360d412a5c83c5c8258a642fb8ee6cd125bbbfbcd7334e01", "at": "2026-10-03T17:18:15", "note": "D 묶음15"}
+{"id": "h050_n1_pc_move15", "sha": "fd82171e9de563afb83c893c7de91fd8e4102429799af56910f692f89ab81f6c", "at": "2026-10-03T17:18:16", "note": "D 묶음15"}
+{"id": "h051_n2_pc_move25", "sha": "e524687067c0d0feaf085cb3831313d07a3204991ef611100fe6a226f2910531", "at": "2026-10-03T17:18:16", "note": "D 묶음15"}
+{"id": "e001_orb15", "sha": "14f301538fdf751f5ef5e8d1d2ea3534bec395460fd9d001ef958caa882ec395", "at": "2026-10-03T18:29:43", "note": "ORB 15분 돌파 추종, 손절 레인지 중간, 익절 레인지 폭"}
+{"id": "e002_pdhl_reject", "sha": "9b4f86539b354229200d81e9f459cd7de7cf14f3287fc7006f604776bdfb9afb", "at": "2026-10-03T18:29:43", "note": "PDH/PDL 첫 터치 거부, 익절 VWAP 또는 2R"}
+{"id": "e003_ema9_20", "sha": "ac98a28777a3c983ad0008960360da1bc24d02412668f1fd7b8158d1e72ac6ce", "at": "2026-10-03T18:29:43", "note": "5분 EMA 9/20 교차 + VWAP 같은 쪽"}
+{"id": "e004_vwap_2sd", "sha": "3baeba1764d057c203a1c6e9b42dac3dd5fe79b1f85796b84df40f307e7079e7", "at": "2026-10-03T18:29:43", "note": "VWAP ±2σ 밖 마감 후 복귀 평균회귀"}
+{"id": "e005_pdhl_retest", "sha": "c16051dbb1a59379c9589889526e88ea6261348295f4e8c59f14e9ff0d891308", "at": "2026-10-03T18:29:44", "note": "PDH/PDL 돌파 후 되돌림 확인"}
+{"id": "e006_pdhl_reject2", "sha": "e479774d2878aaf2dfc81fe6d4485b4360d740de5fbb695639fa9904d8eaafaa", "at": "2026-10-03T18:35:16", "note": "PDH/PDL 거부 2번째: 첫 터치를 10:00 이후부터 셈"}
+{"id": "e007_orb30_vwap", "sha": "16517f234e08ec86b2ee0c104e6995b5e48aa4767ce51d0139de35621e571cad", "at": "2026-10-03T18:35:16", "note": "ORB 30분 돌파 + VWAP 같은 쪽, 레인지 반대 끝 손절, 2R"}
+{"id": "e008_va80", "sha": "c8f63a9cf0ab57f86a01a65562357135f51d47748b5ba309a8dc9f189c12c05f", "at": "2026-10-03T18:35:16", "note": "거래량 프로파일 80% 룰"}
+{"id": "e009_pivot", "sha": "6895c0c2e139785b08b1f902864b3cf221ca1280afafffca7772e936c6b42cb9", "at": "2026-10-03T18:35:16", "note": "플로어 피벗 P/S1/R1 첫 터치 반등(시가 방향만)"}
+{"id": "e010_macd", "sha": "1c5ce4e9c848a6bf41c2f76e78f058afc95f9efd4fb402d4ee177418dff1c4ff", "at": "2026-10-03T18:35:16", "note": "5분 MACD 히스토그램 전환 + 15분 MACD + VWAP"}
+{"id": "e011_failed_break", "sha": "a1de95426a92d005a3a21843d76805d45b4807c79f8c4cc75bfa5f67779b0554", "at": "2026-10-03T18:41:19", "note": "E-FAILED-BREAK: PDH/PDL/PM고저 0.2% 이탈 후 복귀 → 반대 진입, VWAP/2R"}
+{"id": "e012_cam_brk", "sha": "c912fae904fbdb27f0e5d61e3a8f7c72983086fabfc9893a8bbcb7dff0f34745", "at": "2026-10-03T18:41:19", "note": "E-CAM-BRK: 카마릴라 H4/L4 종가 돌파 추종, 손절 H3/L3, 2R"}
+{"id": "e013_gapfill", "sha": "1cef0f3ed331c8a26d167c8eee7831f7ddbfc1002cfd471d1246a0736b1d9771", "at": "2026-10-03T18:41:20", "note": "E-GAPFILL: 갭 1~4% 첫30분 연장 실패 후 레인지 반대 돌파 → 전일 종가 목표"}
+{"id": "e014_rsi2", "sha": "8764a0027c12e87a834ced1e46fb5f3febaa04a7727bc477d0807fa1542900d0", "at": "2026-10-03T18:41:20", "note": "E-RSI2: 5분 RSI(2) <10/>90 + 일봉 50일 평균 필터, RSI 70/30 청산, 손절 2%"}
+{"id": "e015_supertrend", "sha": "615ab5be2f6aa54c378c0e1570d791c058ee79a4fe5a10b54b21e909d10f1b17", "at": "2026-10-03T18:41:20", "note": "E-SUPERTREND: 5분 슈퍼트렌드(10,3) 전환 + ADX>25, 반대 전환 청산"}
+{"id": "e016_poc_bounce", "sha": "b992ed424765801febab2723cc9e6a07318b4b675fe34f3aa09658a321a3573b", "at": "2026-10-03T18:45:52", "note": "E-POC-BOUNCE: 전일 POC ±0.3% 첫 터치 반등(시가 방향만), 2R"}
+{"id": "e017_swing_sr", "sha": "3cbdfa046f58dd528af28e105fdaa8f47bfee885ecae97321ec228f23b383cee", "at": "2026-10-03T18:45:52", "note": "E-SWING-SR: 장중 스윙 고저 2회 이상 막힌 레벨 돌파 추종, 손절 돌파봉 반대 끝, 2R"}
+{"id": "e018_confluence", "sha": "129a33fe2aa6c9b14229c1d43663dda3c84c524500f601dc4fd41d325f035b03", "at": "2026-10-03T18:45:53", "note": "E-CONFLUENCE: 레벨 2종 이상 0.3% 겹침 구역 첫 터치 반등/거부, 2R"}
+{"id": "e019_squeeze", "sha": "a8b2cf22c7e9c9bb02549d31fc8af2adabd099516c2f7070b60a89e37ee92e35", "at": "2026-10-03T18:45:53", "note": "E-SQUEEZE: TTM 스퀴즈 6봉 이상 후 해제 → 모멘텀 방향, 손절 켈트너 반대, 2R"}
+{"id": "e020_ema_cloud", "sha": "094a6fae59ae6b12e73cef4d90a2b52f8a7eba13dca89f3084e7026d5eef4a14", "at": "2026-10-03T18:45:53", "note": "E-EMA-CLOUD: 리퍼스타 8/9 빠른 구름 눌림(34/50 구름 위/아래 추세), 구름 이탈 청산"}
+{"id": "e021_cam_rev", "sha": "4ba287fd8edd17e17f0c42bb611acaa2fc98d3d4caef8b7121afa5d79c2ac53a", "at": "2026-10-03T18:50:18", "note": "E-CAM-REV: 카마릴라 H3/L3 반전, 손절 H4/L4, 목표 H1/L1 또는 2R"}
+{"id": "e022_avwap", "sha": "2eab66872c36f276915ffdcd57ba828c19795c79412b615ca17da6ec25dab386", "at": "2026-10-03T18:50:18", "note": "E-AVWAP: 전일 고점 앵커 AVWAP 되찾기 롱 / 전일 저점 앵커 AVWAP 이탈 숏, 2R"}
+{"id": "e023_15m_trend", "sha": "3b73d1037fa3e60525f04cc6fcfb889643d87a4a1b969faf9ed20b30e5e37eda", "at": "2026-10-03T18:50:18", "note": "E-15M-TREND: 15분 EMA20 추세 + 5분 RSI(14) 40~50→50 리셋, 2R"}
+{"id": "e024_rsi_div", "sha": "d1f65b058870905b41ce94f00abe1808307971cd3146becebe87d0d22324466c", "at": "2026-10-03T18:50:18", "note": "E-RSI-DIV: 5분 스윙 RSI 다이버전스 + 신호봉 돌파 확인, VWAP/2R"}
+{"id": "e025_intraday_mom", "sha": "ec91857f93a4c355856d0e1af84268c467c489de8650f6de1a60dd443ef4463a", "at": "2026-10-03T18:50:18", "note": "E-INTRADAY-MOM: 첫 30분(전일 종가→10:00) 방향으로 15:25 진입 15:55 청산(Gao 2018)"}
+{"id": "e026_nr7_orb", "sha": "0b27efb4bf1669750ad31862f244a6e8df37d48cce48ef4b719656d1fb69dae5", "at": "2026-10-03T18:54:27", "note": "E-NR7-ORB: 전일 NR7/인사이드 데이 다음날만 ORB15 (e001 과 같은 매매)"}
+{"id": "e027_round", "sha": "91daf2594e4ddddd1ffb50df0a2b378d99839a1a1239206f70b352f1678a01d6", "at": "2026-10-03T18:54:27", "note": "E-ROUND: 라운드 넘버 첫 터치(10시 이후) 반등/거부, 시가 기준 지지/저항, 2R"}
+{"id": "e028_vwap_1sd", "sha": "884792d9ba5a81ece8bc98b54f3063bc9a50cea6ccc5687d8a737ed1e15a6365", "at": "2026-10-03T18:54:27", "note": "E-VWAP-1SD-TREND: VWAP+1σ 위 3봉 연속 후 +1σ 눌림 양봉 롱(대칭 숏), 2R"}
+{"id": "e029_donchian", "sha": "2ee43c52b876d974f1d786ef5ad7f377d99f41c41827de61f2913121277b932a", "at": "2026-10-03T18:54:27", "note": "E-DONCHIAN: 터틀 장중판 20봉 돌파, 10봉 반대 돌파 청산, 손절 2N"}
+{"id": "e030_stoch", "sha": "624f24fde1b5ff9334d22ee9577dbd768779cbd2ed6d462e198ed0e9c9a730c2", "at": "2026-10-03T18:54:27", "note": "E-STOCH: 슬로우 스토캐스틱(14,3,3) 20/80 구간 교차, 손절 5봉 극값, 2R"}
+{"id": "e031_fib618", "sha": "465c94832c7fc6f2ad303a6a2c1c11b79e99e1403e494b188a8a4a9a18ce76ac", "at": "2026-10-03T18:58:24", "note": "E-FIB-RETRACE: 장중 스윙 구간(≥1.5%) 61.8% 되돌림 반등, 손절 구간 시작, 목표 구간 끝"}
+{"id": "e032_hod_break", "sha": "d612214400c3367386c2fe52130db29149cad3e87b213843886437fdaf1af907", "at": "2026-10-03T18:58:24", "note": "E-HOD-BREAK: 11시 이후 그날 고점/저점 종가 돌파 + VWAP 같은 쪽, 2R"}
+{"id": "e033_vol_spike", "sha": "f33aa1ce6e3fe3e3d89ee28f5459678b0d433601de273011047b3923933c049b", "at": "2026-10-03T18:58:24", "note": "E-VOL-SPIKE: 거래량 ≥3×20봉평균 + 몸통 60% 봉 방향 추종, 2R"}
+{"id": "e034_inside_bar", "sha": "2fb672f99059dbb8a56196a0aa06b4f386586dd81221f573560964436abe2831", "at": "2026-10-03T18:58:24", "note": "E-INSIDE-BAR: 인사이드 바 다음 봉이 마더 바 고저 종가 돌파 추종, 2R"}
+{"id": "e035_cci", "sha": "f40c9133ba2d13e87356f14fd72d7e5cbd181206b89963b61e8ac693bd9dacd2", "at": "2026-10-03T18:58:24", "note": "E-CCI: CCI(20) ±100 복귀 반전, 손절 5봉 극값, 2R"}
+{"id": "e036_ib_break", "sha": "ae78afedd8d546b9a4139de02beb1a6282a5aaf7ceaee363e797a5a60eba4dcd", "at": "2026-10-03T19:02:17", "note": "E-IB-BREAK: 첫 60분(IB) 이탈 연장, 손절 IB 중간, 목표 IB 폭×1, 10:30~14:00"}
+{"id": "e037_heikin", "sha": "b896c70acb9f0fd878888be6fb5c03201b745caa34fae2414f6a5046dda6589c", "at": "2026-10-03T19:02:17", "note": "E-HEIKIN: 헤이킨아시 음→양 전환 + 꼬리 없는 양봉 2연속, HA 색 반전 청산"}
+{"id": "e038_psar", "sha": "ae3c61ea0b851bb681b9ad763863c3be3ba93307f3562319dcfafadd3bf8c9e2", "at": "2026-10-03T19:02:17", "note": "E-PSAR: 파라볼릭 SAR(0.02/0.02/0.2) 전환 + 15분 EMA20 같은 쪽, 반대 전환 청산"}
+{"id": "e039_open_test", "sha": "8748fbe9504fb8b9f40ff87d80dd97a9690743a97547af628d255cfa050aff31", "at": "2026-10-03T19:02:17", "note": "E-OPEN-TEST: 첫 15분 한쪽 극단 먼저 테스트 후 반대쪽 25% 마감 → 반대 진입, 2R"}
+{"id": "e040_mfi", "sha": "9d19d08cb2166b2ec0452c4b6f548353898463d47bcab56a772689e4821dd1aa", "at": "2026-10-03T19:02:18", "note": "E-MFI: 5분 MFI(14) 20/80 복귀 반전, 손절 5봉 극값, 2R"}
+{"id": "e041_pm_gapgo", "sha": "ec6302b887e1ff90b9482c545950778b16a06c3c7099b64c020d244f605a3273", "at": "2026-10-03T19:14:22", "note": "프리마켓 고저 갭 앤 고"}
+{"id": "e042_adx_di", "sha": "f097d74900ac70cac19de4a610d355e2331dc99da63a53b7cc6d1823f6288532", "at": "2026-10-03T19:14:44", "note": "ADX+DI 교차"}
+{"id": "e043_vwap_reclaim", "sha": "cf135ba6865799d3166e1c9408c2807f9e47f7026d0869437d53de9cd717be93", "at": "2026-10-03T19:15:08", "note": "VWAP 재탈환"}
+{"id": "e044_turtle_soup", "sha": "1e42e7ebac4ed0163ec1702ed49ce4d9a80cc5d366141a7a020949da26b79995", "at": "2026-10-03T19:15:29", "note": "터틀 수프"}
+{"id": "e045_ichimoku", "sha": "37b78a50dc8fce3fa6c18be223546af0eab6b4825a450f2b96fb43def73cbc54", "at": "2026-10-03T19:18:32", "note": "일목 구름 돌파"}
+{"id": "e046_5d_hl", "sha": "85802e6ec0de4040c01c32c71e2bcab3d2f9b6de61fad267f20aaae184821f44", "at": "2026-10-03T19:18:56", "note": "5일 고저 돌파"}
+{"id": "e047_pdc_touch", "sha": "0ac3075f30c85fa3783094d28d043e1cb6d1a3d8a2d5519fc584e2b6104a716a", "at": "2026-10-03T19:19:19", "note": "전일 종가 첫 터치"}
+{"id": "e048_obv_lead", "sha": "2df82b3fc4756216253ac81ab9a8b3dce1b353194402bf6349195031b33ff340", "at": "2026-10-03T19:19:39", "note": "OBV 선행"}
+{"id": "e049_elder", "sha": "537dfa7edcca3ae37056a18ef00379c6675663891e9fa63d9a9a698f4554745a", "at": "2026-10-03T19:23:04", "note": "엘더 3중 스크린"}
+{"id": "e050_open_test_tp15", "sha": "c3a98c2a3077390c57cb709719080c6fbf8fde47a88c8599d39f5869865ed1ca", "at": "2026-10-03T19:23:29", "note": "개장 테스트 2번째 TP1.5R"}
+{"id": "e051_orb5_retest", "sha": "e1269c124cba95ab5795db51df5f767ad0fee611a7e2aac07c650ff33ab6bf7f", "at": "2026-10-03T19:23:52", "note": "5분 ORB 되돌림"}
+{"id": "e052_pd_vwap", "sha": "6a8319422d08f91377a730d583e381482eb6ab10e3c664fd4f0c67fb3a0a1b4a", "at": "2026-10-03T19:24:14", "note": "전일 VWAP 첫 터치"}
+{"id": "e053_holy_grail", "sha": "79bb0d6ae7ab5df1becfe4d91ea6134419a35140d550150d26d5561861b66071", "at": "2026-10-03T19:24:35", "note": "성배 셋업"}
+{"id": "e054_lunch_break", "sha": "d9b0350ac36f8134f588347918b8f4bd8a1f7e97009243cd0d5bc45fe823f110", "at": "2026-10-03T19:28:12", "note": "점심 횡보 돌파"}
+{"id": "e055_nr7_5m", "sha": "5ee9171e804fc25cfa4252a54073b558970bbc52cd337a27d146d5900bcf7ad2", "at": "2026-10-03T19:28:33", "note": "5분 NR7"}
+{"id": "e056_leadlag_qqq", "sha": "01fb132434e1c345adeba7d8bff14d77700fb65f9c3dd4e582056547832b094c", "at": "2026-10-03T19:28:56", "note": "QQQ 선행 따라잡기"}
+{"id": "e057_leadlag_nvda", "sha": "9076d7a1ebb3f2ddcf695fb9bd0f83367517897fec3f42582c85bfbe4a400a7c", "at": "2026-10-03T19:29:25", "note": "NVDA 선행 따라잡기"}
+{"id": "e058_orb30_trap", "sha": "2811275008a11c43d56f86537f69b25b067cd79a2a2ebc060955e14c467b4d82", "at": "2026-10-03T19:29:52", "note": "ORB30 가짜 돌파 반대"}
+{"id": "e059_clv_cont", "sha": "94b021f191d9eabe688fce1ecdd5bd64aef5388cf3e959aa30bfe7f5201c6333", "at": "2026-10-03T19:32:20", "note": "전일 종가 위치 지속"}
+{"id": "e060_open_drive", "sha": "f0d0cec303805e265298b127a3f1b387f96cc640599b1d79d92e753b6d5a3bca", "at": "2026-10-03T19:32:42", "note": "개장 드라이브"}
+{"id": "e061_ib_fade", "sha": "f040a7abd9221a649d2827fa4f91b900801311a52d3a5adbb8980334daa5921b", "at": "2026-10-03T19:32:57", "note": "좁은 IB 가장자리 거부"}
+{"id": "e062_climax_rev", "sha": "cead5d4c599fe63b588a9d9bd9d8412909bafa10ad0950434bb9299db1107b19", "at": "2026-10-03T19:33:21", "note": "거래량 클라이맥스 반전"}
+{"id": "e063_orb5_zarattini", "sha": "9e94131b7e43ca816ec14e41568089a90fff812ad6b64e3e1c29aa32e54ad4c9", "at": "2026-10-03T19:34:16", "note": "Zarattini 5분 ORB"}
+{"id": "e064_rvol_gap", "sha": "656b64308e896951800fe8f0632af0223e316d3b0711d18c3c083c682d3e99c1", "at": "2026-10-03T19:34:38", "note": "상대거래량 갭"}
+{"id": "e065_ema200", "sha": "19d8ffcddb949a92052ee4bff6fa9e7687344380057ce93bc63a31ac36db971f", "at": "2026-10-03T19:35:05", "note": "5분 EMA200 반응"}
+{"id": "e066_keltner", "sha": "15e3f174d639c5f5353da3ce2fdc1d5e3cbd59ac64a455f016b8cb1d176f0326", "at": "2026-10-03T19:35:28", "note": "켈트너 돌파"}
+{"id": "e067_willr", "sha": "a73b7c6beb359604c37e1414dc2350fee8c953ffa834e195dcab3b17cad9b7bb", "at": "2026-10-03T23:49:59", "note": "e067_willr"}
+{"id": "e068_weekly_pivot", "sha": "965c9bb984d4a447616814dab5f9a79d8c9508debf7503b6c6e796384035d93e", "at": "2026-10-03T23:50:35", "note": "e068_weekly_pivot"}
+{"id": "e069_orb_trend", "sha": "ceb708f0365d51a8860d2d0d4f09958eac9716a0daff3116ed3a5cf89bdf0241", "at": "2026-10-03T23:51:07", "note": "e069_orb_trend"}
+{"id": "e070_heston", "sha": "44930b9eac5d56ed0b3ec07a8572525821d554ad93545217e2958e4187b693c9", "at": "2026-10-03T23:51:41", "note": "e070_heston"}
+{"id": "e071_trix", "sha": "dc3990510ee144b3dd067709f970c674d83e9fab92f96326822145eceeb25da1", "at": "2026-10-03T23:54:32", "note": "e071_trix"}
+{"id": "e072_half_range", "sha": "ceecddcda35624d5eef4ad8212a9e67f5261407781e7721bceee81c659789ebd", "at": "2026-10-03T23:55:06", "note": "e072_half_range"}
+{"id": "e073_aroon", "sha": "04d65576db342d3c9579ed1ed0bce973eefab1a395854a71cf5b6ffcb50aa162", "at": "2026-10-03T23:55:39", "note": "e073_aroon"}
+{"id": "e074_atr_exhaust", "sha": "c982cd3827582e537bef334c826659b61fa0bb1854f0966b84b1b886e595453e", "at": "2026-10-03T23:56:15", "note": "e074_atr_exhaust"}
+{"id": "e075_linreg", "sha": "0dc4a2970a1f5908a4d11a32df167c92f0cd7adb514bdfcd3f23cc2819de5c0e", "at": "2026-10-03T23:59:26", "note": "e075_linreg"}
+{"id": "e076_pdhl_gap_support", "sha": "65d5e4f32bb339239fb183ead2c04c9e6cf208acde23aa85cea68840f789ee7f", "at": "2026-10-04T00:00:03", "note": "e076_pdhl_gap_support"}
+{"id": "e077_ib_profile", "sha": "f9e9ff0cf00e16912c7e1f7790310590f3a5f10ddd546258abd67bd48d14ff7a", "at": "2026-10-04T00:00:36", "note": "e077_ib_profile"}
+{"id": "e078_week_open", "sha": "ff3058644d9c3832446bd9d9cf77b1032dc6adc7c5260018d2e358a049eba6e4", "at": "2026-10-04T00:01:08", "note": "e078_week_open"}
+{"id": "e079_hull", "sha": "1160445b9440d349fda0b59d79745c1e686407ef8d8067946e356a35bfee6155", "at": "2026-10-04T00:01:30", "note": "e079_hull"}
+{"id": "e080_cmf", "sha": "fc872af2993f2144cb533c247a3a41899c496cde3bc22f6bc03cb5f035d6f117", "at": "2026-10-04T00:02:06", "note": "e080_cmf"}
+{"id": "e081_open_level", "sha": "8fc2b7aa3515dcc1ffb609d63f414f00d18e4500034a98324b3abc00d1c52dff", "at": "2026-10-04T00:02:41", "note": "e081_open_level"}
+{"id": "e082_double_bottom", "sha": "e4cd769153dc6855fa711b86f278129c33554951f8fc433a8aa84f1f53e608a3", "at": "2026-10-04T00:03:13", "note": "e082_double_bottom"}
+{"id": "e083_letf_rebal", "sha": "de686fe199ac6b45a80e2ab7c8c92ff7284ce5095c8cd90b8709726363b56678", "at": "2026-10-04T00:04:19", "note": "e083_letf_rebal"}
+{"id": "e084_vwap_fade_close", "sha": "1dd406ccaf290295bba82d83135932e36f972060f8b85a29a5eecc47d2ab6972", "at": "2026-10-04T00:04:37", "note": "e084_vwap_fade_close"}
+{"id": "e085_qqq_orb", "sha": "356f8363d7c7beb44b89255d3ce069f8d1269da46ac30512daf4a94c3136b816", "at": "2026-10-04T00:05:09", "note": "e085_qqq_orb"}
+{"id": "e086_gap_orb", "sha": "e6cbceb46ae89b4a23d388b777e391c50686cb022710ff4cbda60cbdce581ff5", "at": "2026-10-04T00:05:51", "note": "e086_gap_orb"}
+{"id": "e087_pm_level_reject", "sha": "5b88dafc31565a673fe096d9e695b6911969e5fa14eb4bfdfd43257caca55d2a", "at": "2026-10-04T00:07:01", "note": "e087_pm_level_reject"}
+{"id": "e088_weekly_vwap", "sha": "b404fc40dc0415b0e46bb39187d43c013649cf6f5505d64bff27c5f8b42b9b7f", "at": "2026-10-04T00:07:34", "note": "e088_weekly_vwap"}
+{"id": "e089_cpr", "sha": "5b26b16624404cae101b286d9fc77028d4e068a9d00ff292ceeea9fd85ab4d7f", "at": "2026-10-04T00:08:07", "note": "e089_cpr"}
+{"id": "e090_daily_ma", "sha": "c0deb1a9b984cb2654c682a79acde874c928fc70cae3af4d37fe2165d7e23d9f", "at": "2026-10-04T00:08:39", "note": "e090_daily_ma"}
+{"id": "e091_pdh2", "sha": "98028135596807190f8e7377f09130a6d7961f1f907e2c93a38e19bbc3e8388a", "at": "2026-10-04T05:49:36", "note": "전전일 고저 첫 터치 거부/반등"}
+{"id": "e092_lasthour", "sha": "669d2793d13d382574cc6663bd053af0fa92123182a10a035659982fce24d1b5", "at": "2026-10-04T05:50:18", "note": "전일 마감1시간 고저 첫 터치"}
+{"id": "e093_engulf_level", "sha": "83005d723d97982b5d45c07655c137de208be9fad4b8f6f19bf906ae4356ebcd", "at": "2026-10-04T05:50:54", "note": "PDH/PDL/PDC 인걸핑"}
+{"id": "e094_bband_rev", "sha": "f5bc01613b44152d1e270721dd92a0f30d4f391385ada4b72c64762e47622e39", "at": "2026-10-04T05:51:31", "note": "볼린저 20,2 복귀 평균회귀"}
+{"id": "e095_roll3_vp", "sha": "84e7665358e8af87995e25b359191415c096d18d64c4a38b7edb18093feece9b", "at": "2026-10-04T05:54:05", "note": "3일 합산 프로파일 POC/VAH/VAL 첫 터치"}
+{"id": "e096_ema_ribbon", "sha": "18d9dcb68b6f18f77d970159988aab339bc48bde02b0e09d94de79dd00129d1f", "at": "2026-10-04T05:54:42", "note": "EMA 5/8/13/21 리본 정렬 전환"}
+{"id": "e097_td9", "sha": "8c1ecac233fa8d3aa26970bdf39e21b160883ee7eafb493d5900b11d1a9b0a8f", "at": "2026-10-04T05:55:20", "note": "TD 셋업 9 반전"}
+{"id": "e098_zscore_open", "sha": "248ebe68426dc26f646d81d5a0f08a21c052b904d47d1d650c8bb75baa96afc8", "at": "2026-10-04T05:55:58", "note": "시가대비 z 2 과열 역추세"}
+{"id": "e099_orb30_retest", "sha": "8c86bd14ce7eb7759a31b87d32a2319c6edc0783a95a43651972d1f044449273", "at": "2026-10-04T06:04:09", "note": "30분 레인지 돌파 후 되돌림"}
+{"id": "e100_daily_rsi2", "sha": "da34e31368e0a46a225ee98c0addc37e9112fad0f9e476b84cf0a8ebd76eb268", "at": "2026-10-04T06:04:40", "note": "일봉 RSI2 10/90 + 50일선 시가진입"}
+{"id": "e101_streak3", "sha": "0157536107f67c10c6d60eb076c9c67164809f27249957a17789525a07387cac", "at": "2026-10-04T06:05:00", "note": "일봉 3연속 하락/상승 반대 시가진입"}
+{"id": "e102_pm_volume", "sha": "1eb7249bef8d815df0c46013f3e82bb4eab0b30929b3facc4b07ea40e77a9a00", "at": "2026-10-04T06:05:24", "note": "PM 거래량 2배 + 갭방향 ORB5"}
+{"id": "e103_pinbar_extreme", "sha": "974feaba7246600e8dd7f86119fe3374d362cbac08cb573d83497955b6daf6c5", "at": "2026-10-04T06:07:27", "note": "장중 고저 갱신 핀바 반전"}
+{"id": "e104_avwap_extreme", "sha": "b212ce1b2c947cf7b7e6d6f6d68519bbb4da75de490832b4b7a68c7091c43968", "at": "2026-10-04T06:08:04", "note": "당일 저고점 앵커드 VWAP 첫 눌림"}
+{"id": "e105_3soldiers", "sha": "43c2ee4cb8df36cc8870f25e129d233c6df45e09768239523d388967843dff3c", "at": "2026-10-04T06:08:41", "note": "적삼병 흑삼병 + VWAP"}
+{"id": "e106_vol_dryup", "sha": "0eed5605bd3d5b6e45d90551edecc30edc1cacc2cb7dd046519b0143fb7b9920", "at": "2026-10-04T06:09:16", "note": "거래량 마름 후 재돌파"}
+{"id": "e107_vol_dryup2", "sha": "f0193c5c39b31991c57304a51603d3a80416ff922208f1e3b259dce894b41552", "at": "2026-10-04T06:12:03", "note": "거래량 마름 기준 0.8 (E-VOL-DRYUP 2번째)"}
+{"id": "e108_hod_retest", "sha": "4d9674b97827a1a01e7ea8c717fee1437150a38a6687bcc55a293d55f6b6ae09", "at": "2026-10-04T06:12:41", "note": "장중 고저 돌파 후 되돌림"}
+{"id": "e109_pmh_retest", "sha": "fb5492ce201f3033d0e91ff64816e60d6bbff0b1f4deacee5b4efaa021862ad1", "at": "2026-10-04T06:13:19", "note": "프리마켓 고저 밖 개장 되돌림"}
+{"id": "e110_dow_structure", "sha": "920d85e6b99f254f877663e62c2ddfb7df0c9edb296862c841587369420a26da", "at": "2026-10-04T06:13:55", "note": "다우 구조 스윙 돌파"}
+{"id": "e111_crabel_stretch", "sha": "071d0fbcfcd58f955a245a843c210d71c45c7d9f9505879dae4d1acd8a744035", "at": "2026-10-04T06:16:56", "note": "크레이블 stretch 시가±10일 평균 돌파"}
+{"id": "e112_pivot_brk", "sha": "9302989a94829a468993faa20958845cd07e668ab1af67b4052a2a228d1d207c", "at": "2026-10-04T06:17:32", "note": "피벗 R1/S1 돌파 추종"}
+{"id": "e113_30m_swing", "sha": "f21af0eb5e22974eddd0c2f27a76bb883801c423082d00590df8b2f1a12fa168", "at": "2026-10-04T06:18:08", "note": "직전 5일 30분 스윙 고저 첫 터치"}
+{"id": "e114_rvol_tod", "sha": "a39515efef3103bb26705de8f870d0116478e425119a137b9fb39c049547ea55", "at": "2026-10-04T06:18:46", "note": "시간대 RVOL 3배 장대봉 추종"}
+{"id": "f001_select_top1", "sha": "3d8c5dbdfa5e508b72c5f3fe82fa9e08491f94eec617ded2cd9f66a57fbe65d2", "at": "2026-10-04T14:22:04", "note": "F 규칙 고르기 f001_select_top1"}
+{"id": "f002_select_top3", "sha": "523a8aa3d8717b3880004abeb2cc4374d31758fe523ed44f1a9ef65b01c566a4", "at": "2026-10-04T14:22:04", "note": "F 규칙 고르기 f002_select_top3"}
+{"id": "f003_select_rest", "sha": "ce4b546835ac18b23e5c3076881ef0c1e51bf39494cd417bd3dc098ecce82f8a", "at": "2026-10-04T14:22:04", "note": "F 규칙 고르기 f003_select_rest"}
+{"id": "f004_select_3m", "sha": "e7cba5ae9533a1947d179cae5bec627c5b97ef49f55a23c6af93223cbf8d4db1", "at": "2026-10-04T14:22:05", "note": "F 규칙 고르기 f004_select_3m"}
+{"id": "f005_select_top1", "sha": "687073327a30d5ad7768828392b5baefe0b9877f1ecbd0c15f47f47d29a167c2", "at": "2026-10-04T14:23:29", "note": "F 규칙 고르기 f005_select_top1"}
+{"id": "f006_select_top3", "sha": "cae151c49bff49dbea8f7a053b8af8442d6066e421c219f7462994604331d62e", "at": "2026-10-04T14:23:29", "note": "F 규칙 고르기 f006_select_top3"}
+{"id": "f007_select_rest", "sha": "b23873a8eb6a418a5144ee5da0a732d341cdd7ee6073ca4d2ff95ad21d31a999", "at": "2026-10-04T14:23:29", "note": "F 규칙 고르기 f007_select_rest"}
+{"id": "f008_select_3m", "sha": "7126dac7f21e01e4186fbf99723ef68f1a95afb5ff90ccd409bb3b762ebac307", "at": "2026-10-04T14:23:29", "note": "F 규칙 고르기 f008_select_3m"}
+{"id": "f009_bandit_hedge", "sha": "5d824ab6ef305425914d6b09547a675c737f94fa810a439226d5fe8d5fd12c8c", "at": "2026-10-04T14:26:04", "note": "F f009_bandit_hedge"}
+{"id": "f010_equity_filter", "sha": "86851c980d7fb9b6d8e8997918c09e170f73170ffddfa6aae15bc97e6ca30a1f", "at": "2026-10-04T14:26:04", "note": "F f010_equity_filter"}
+{"id": "f011_regime_ma50_d001", "sha": "4307ac5e51d590982af302f2ab8767162bf0a2f8674230e04ffcb697b7c88099", "at": "2026-10-04T14:26:05", "note": "F f011_regime_ma50_d001"}
+{"id": "f012_regime_vol_d001", "sha": "76ff10a32544d6ab3c6dfc9deb19f77eef8212fea486941370d90750423f45d4", "at": "2026-10-04T14:26:05", "note": "F f012_regime_vol_d001"}
+{"id": "f013_regime_select", "sha": "a489ec51164e169599fec80af2663bc3c9631a74def19970fbf72d3aa9f89d1f", "at": "2026-10-04T14:26:05", "note": "F f013_regime_select"}
+{"id": "f014_ob_5m", "sha": "975c0930f7f61ba1609af75b9fd1f7282cdc7081c84d5430ef80d44153d4095f", "at": "2026-10-04T14:30:35", "note": "F f014_ob_5m"}
+{"id": "f015_ob_15m", "sha": "a69ab9d9d60205e5a6a4fb7aab75e574a6351ac380bbde1149acac6df186091e", "at": "2026-10-04T14:30:35", "note": "F f015_ob_15m"}
+{"id": "f016_ob_fvg", "sha": "02d9176eac4cd48f2b332d4e9a1bdf623ba3bcdba42337c0665a049a30ae0db7", "at": "2026-10-04T14:30:35", "note": "F f016_ob_fvg"}
+{"id": "f017_ml_logit", "sha": "6797719241df3c755474723d929b55eafe6af98962becbfa331aaf55c36ad86e", "at": "2026-10-04T14:32:47", "note": "F f017_ml_logit"}
+{"id": "f018_ml_rulevote", "sha": "aa0b0dd48019bdeb1ce56ed5a68513e559b8d309925994f371a9e276b1027068", "at": "2026-10-04T14:32:47", "note": "F f018_ml_rulevote"}
+{"id": "f019_d001_killswitch", "sha": "945b2161b49c9e4e1ad2ed9947602baa6e93d851fb3c3616a5597fc00d7235b4", "at": "2026-10-04T14:38:51", "note": "F f019_d001_killswitch"}
+{"id": "f020_d001_learn_filter", "sha": "e2a04c322f4ef8666f60e00bb6bd674700e387253df8dfb15cf69f65f073d7b2", "at": "2026-10-04T14:38:51", "note": "F f020_d001_learn_filter"}
+{"id": "f021_momrev_switch", "sha": "76fc167112b1b24cc176c91cdd9cb38e9de635ab14140a808178ece07470c8f0", "at": "2026-10-04T14:38:51", "note": "F f021_momrev_switch"}
+{"id": "f022_daytype_ml", "sha": "c4c959663c09d16c7fb7571c58e57bd32e9e6ee30a125458155b8c55c55930d8", "at": "2026-10-04T14:41:45", "note": "F f022_daytype_ml"}
+{"id": "f023_rl_state_bandit", "sha": "8dc11edb7414475985750ec412dbb7e5b5eb760d58c3ee1a08521bd967a9974a", "at": "2026-10-04T14:41:45", "note": "F f023_rl_state_bandit"}
+{"id": "f024_vote_k", "sha": "4df24e5f4e81ed2eb8800657dad5186c808c423365d0449296bb7a60eb5e1d99", "at": "2026-10-04T14:41:45", "note": "F f024_vote_k"}
+{"id": "f025_knn_day", "sha": "1457a8bdd7f351398022175921be34939a1d0c9cadfcc676f56a5c57ae2bbdd3", "at": "2026-10-04T14:41:45", "note": "F f025_knn_day"}
+{"id": "f026_regime_ma50_d005", "sha": "5b0736a66e0d26a8691670c589940fd139904fe0ae6cad640f4ab9441bba3ba8", "at": "2026-10-04T14:45:52", "note": "F f026_regime_ma50_d005"}
+{"id": "f027_regime_all", "sha": "2b4b8dae4cc755f79ee37c72065a00f21b58d0351ce1b12249e479f36e3a375f", "at": "2026-10-04T14:45:52", "note": "F f027_regime_all"}
+{"id": "f028_exit_learn", "sha": "7ec52077a631ea9858f68e8b816909cbe84427f60fda0840c515fff690a374da", "at": "2026-10-04T14:45:52", "note": "F f028_exit_learn"}
+{"id": "f029_ml_stumps", "sha": "0021b3029d8eb42735ebb1688bdfd2af84014864accd592971e18d8b0a877706", "at": "2026-10-04T14:45:52", "note": "F f029_ml_stumps"}
+{"id": "f030_select_lcb", "sha": "0e259905a31f30075ee6b35b9cc01d6144cf28ceba91c380e3b182b0be09ad39", "at": "2026-10-04T14:49:26", "note": "F f030_select_lcb"}
+{"id": "f031_d001_kill_side", "sha": "9f877f3b9dbf6dbf65135a7fa51edb9cce9658c3351a62221d9cf4495c9519ee", "at": "2026-10-04T14:49:26", "note": "F f031_d001_kill_side"}
+{"id": "f032_ml_nb", "sha": "5b4572daaeae28d104080928562e1c6cbbe22b5d94d6801bd8c0405d7120f973", "at": "2026-10-04T14:49:26", "note": "F f032_ml_nb"}
+{"id": "f033_ml_ridge", "sha": "39b4fc4fd8ed7d104703b40a59078c4bb9ef9b63946d23cd218ef0de623303fb", "at": "2026-10-04T14:49:26", "note": "F f033_ml_ridge"}
+{"id": "f034_d001_state_learn", "sha": "a237cf2e39a499b7d04c5643cb65336d7cd8876816df832d662ffd5c4a771118", "at": "2026-10-04T14:52:29", "note": "F f034_d001_state_learn"}
+{"id": "f035_evolve_grid", "sha": "e4c39ca40014554427ff20e3aa2a1a6e380248e1f2ad94f5b2b9d1043003c6fd", "at": "2026-10-04T14:52:30", "note": "F f035_evolve_grid"}
+{"id": "f036_orb_switch", "sha": "8d495a7eed58b580a892ae60cf29702cd7eb9afa63cf609c02477f6e7f7f9371", "at": "2026-10-04T14:52:30", "note": "F f036_orb_switch"}
+{"id": "f037_select_lcb_top3", "sha": "5a5bde78768ac735185f2d4b11b46b1edca5f3e98a6ac7d9b43800390aefc521", "at": "2026-10-04T14:52:30", "note": "F f037_select_lcb_top3"}
+{"id": "f038_regime_hold", "sha": "18e692ce651c18175bc6c5a4773d2ab626c94ebd75923e686bc3feaa7b39aed5", "at": "2026-10-04T14:55:06", "note": "F f038_regime_hold"}
+{"id": "f039_slot_drift", "sha": "dfc97fbf6a88b1ae5de2aa770ec20bb01a5570e1991983dd3243683967db405a", "at": "2026-10-04T14:55:06", "note": "F f039_slot_drift"}
+{"id": "f040_d001_cooldown", "sha": "61bc2e6c859e3e0890122bf6b3dfee1882dc55f475e169f55fcdb7a8f82838bb", "at": "2026-10-04T14:55:06", "note": "F f040_d001_cooldown"}
+{"id": "f041_select_am", "sha": "4f9037b3849890f85df4cf4206d3eb782e8a5059df424433f288844c4339a90b", "at": "2026-10-04T14:55:06", "note": "F f041_select_am"}
+{"id": "f042_wfo_pullback", "sha": "01ee0ba9bf7dd8dc9d577582c4093ae66ba79959eb90d2f159ef894fd55fc76d", "at": "2026-10-04T14:57:19", "note": "F f042_wfo_pullback"}
+{"id": "f043_evolve_orb", "sha": "c6ad371ec5c698704063ae961e36bd55a1c3af58a5f7de11ed4c8e834b7a8778", "at": "2026-10-04T14:57:19", "note": "F f043_evolve_orb"}
+{"id": "f044_evolve_vwapband", "sha": "63b80faf4cd0a4ee1fc39b9b598b8bad205b97997e17d058c31ac74914c3d275", "at": "2026-10-04T14:57:19", "note": "F f044_evolve_vwapband"}
+{"id": "f045_pattern_memory", "sha": "4542e723bc72057a2d2b81b63cab9403e13d984c42b718fc4701ffe5fe7467df", "at": "2026-10-04T15:00:06", "note": "F f045_pattern_memory"}
+{"id": "f046_tsmom_select", "sha": "22ddf78f173dca009acc6e58aae608d888b291608e3796893bf014b17c8c800d", "at": "2026-10-04T15:00:06", "note": "F f046_tsmom_select"}
+{"id": "f047_linucb", "sha": "0c965f2d94f3cca947200035876697a54a88d61607b5af5a091fb0910728f58f", "at": "2026-10-04T15:00:06", "note": "F f047_linucb"}
+{"id": "f048_gp_rules", "sha": "18684d70c123abc92d512ed9a49e68c360597dd16b94248fb0ce5f1dd163de04", "at": "2026-10-04T15:01:38", "note": "F f048"}
+{"id": "f049_kama_cross", "sha": "03a6bd8cc47077ed2424feb35ec2075d41eef65a1686d01ee135b52f07df603a", "at": "2026-10-04T15:03:39", "note": "F f049_kama_cross"}
+{"id": "f050_kalman_trend", "sha": "1b26260e07a3e61c99e9612fc4c59044f1eb6a3b7fd09de8abb12c898d150a0a", "at": "2026-10-04T15:03:39", "note": "F f050_kalman_trend"}
+{"id": "f051_er_switch", "sha": "5a56e2337eb4594d2a8d55c494d22983befc718a83390f35a514eeebcfa3bd96", "at": "2026-10-04T15:03:39", "note": "F f051_er_switch"}
+{"id": "f052_volscaled_pullback", "sha": "bbfa0bf2a6ef0d73daf03873fd7edfce1dcc69894c53f02a70c486f17c5a5375", "at": "2026-10-04T15:05:42", "note": "F f052_volscaled_pullback"}
+{"id": "f054_daytype_switch", "sha": "0ac4e71ffdc3b5a55265c2db54821574634b9e965ee450bb3e8e9759f314eb4b", "at": "2026-10-04T15:05:42", "note": "F f054_daytype_switch"}
+{"id": "f055_volscaled_orb", "sha": "5edb4e642ec14d9cb0ca86421861f9afdcf8fac2c60e786dfd35d41f04bceb84", "at": "2026-10-04T15:07:11", "note": "F f055_volscaled_orb"}
+{"id": "f056_volscaled_vwapband", "sha": "8fac95025529990011b961dd1e47f29027b27f40128b3ca859ac0bcc2313bda5", "at": "2026-10-04T15:07:11", "note": "F f056_volscaled_vwapband"}
+{"id": "f057_volscaled_pb_atr20", "sha": "054c70a50e46d02e5528ffe7a098eec8d8c94ab1805070a07d886813ae449b76", "at": "2026-10-04T15:08:06", "note": "F f057"}
+{"id": "g001_noise_area", "sha": "6b2f12fa6094d80fb56a230023d867eb47a90b4096b4a78f4329ccc47bf2c99e", "at": "2026-10-04T15:37:08", "note": "G 트랙 g001_noise_area"}
+{"id": "g002_vwap_flip", "sha": "6c0b2be5a9d1508d521a4818597ab60bd9ea8129534b5ef868d906c0a4b550d7", "at": "2026-10-04T15:37:09", "note": "G 트랙 g002_vwap_flip"}
+{"id": "g003_orb_inplay", "sha": "75260139940a7924ecef58e57868ada0584e46230e5c3aef07193bd5095e59cb", "at": "2026-10-04T15:37:09", "note": "G 트랙 g003_orb_inplay"}
+{"id": "g004_adr_fuel", "sha": "a803b4c7afb593b1284c2424c1a82738d88720ee18d317157d779f63acbf0744", "at": "2026-10-04T15:42:25", "note": "G 트랙 g004_adr_fuel"}
+{"id": "g005_adr_exhaust", "sha": "2f698dc67a27b95c85c201b80cf0001dd50fb0e243834cbfacbf318be6f7f5d7", "at": "2026-10-04T15:42:25", "note": "G 트랙 g005_adr_exhaust"}
+{"id": "g006_asia_sweep", "sha": "7d301254026b8fbd8f62c7527cc2cea97a9c4d43134cfd2695f1d2e22e28cff5", "at": "2026-10-04T15:42:25", "note": "G 트랙 g006_asia_sweep"}
+{"id": "g007_silver_bullet", "sha": "034a2a84ec5aaba5ba26b4c6a795ee16e59ae22cfcaf61fefaa2aa010edbdbb6", "at": "2026-10-04T15:42:25", "note": "G 트랙 g007_silver_bullet"}
+{"id": "g008_on_inventory", "sha": "94ccbcd0bb3a9ea70d0bfaf72ef4a7daf2bc8e8b3e8d119c2f588bf47b21727a", "at": "2026-10-04T15:46:18", "note": "G 트랙 g008_on_inventory"}
+{"id": "g009_small_gap_fill", "sha": "4c4a2eb6de8cb2694a6584a6cf984c182ad0445001c59a8ab31353f38de4a46c", "at": "2026-10-04T15:46:18", "note": "G 트랙 g009_small_gap_fill"}
+{"id": "g010_ib_narrow", "sha": "c822aba915b40fa1cae5464946f5a079df2c4830a4534e30be96305bb93e4619", "at": "2026-10-04T15:46:18", "note": "G 트랙 g010_ib_narrow"}
+{"id": "g011_orb30_atr", "sha": "17e2570f2cd5c233320d045ef06238f41d3898fbe9a88e1747cb2c61ea6846f1", "at": "2026-10-04T15:46:18", "note": "G 트랙 g011_orb30_atr"}
+{"id": "g012_idnr4_orb", "sha": "b7317d60bd8bccb1cfde5afb449bff8e6ee5819b34f29ae5509d531b0b9b44e5", "at": "2026-10-04T15:46:18", "note": "G 트랙 g012_idnr4_orb"}
+{"id": "g013_dual_thrust", "sha": "1b2a6e8a32ab135554ff47eb4055bff5645a161d3a0b7c78aa040227888e0e64", "at": "2026-10-04T15:51:10", "note": "G 트랙 g013_dual_thrust"}
+{"id": "g014_smt_div", "sha": "c37a6d3a4cc884549e66eba4886f69508b3acc7e598aadd392a87863c0d45de7", "at": "2026-10-04T15:51:10", "note": "G 트랙 g014_smt_div"}
+{"id": "g015_oops", "sha": "ca95e344d07a2572fb36c242bca45e0c80a53d1cb05cc8b91a5aaa42a51c9871", "at": "2026-10-04T15:51:11", "note": "G 트랙 g015_oops"}
+{"id": "g016_on_inventory2", "sha": "7d507bf1e51293cb92e3d64b0b7ff6267d748c04195f1bcba74423a26bfb4f7c", "at": "2026-10-04T15:51:11", "note": "G 트랙 g016_on_inventory2"}
+{"id": "g017_adr_exhaust2", "sha": "c64fbd1ab69dceaff01df4529f5d62833421ad4378f01d5cf3080d98a67261e5", "at": "2026-10-04T15:55:46", "note": "G 트랙 g017_adr_exhaust2"}
+{"id": "g018_ibs", "sha": "36c2da750e3163b6c7aba1ef7b5fcb02efb43e854852090d5862a4f325a6a94d", "at": "2026-10-04T15:55:46", "note": "G 트랙 g018_ibs"}
+{"id": "g019_alligator_fractal", "sha": "7d870ed2f9273bdbe44dbd22ec470edd9f8d1a8c67ff02803dd6f14c3a85e562", "at": "2026-10-04T15:55:46", "note": "G 트랙 g019_alligator_fractal"}
+{"id": "g020_orb30_atr60", "sha": "787e8639dce8a15f4e9a0248aa27db56966ad0b2aa4fe818f3adb35b1bc4f53c", "at": "2026-10-04T15:58:08", "note": "G 트랙 g020_orb30_atr60"}
+{"id": "g021_adr_fuel2", "sha": "3e3a2c9a41bfab265f297698ede70d2b1b68b7400c6e0c493bdf4761d51a0c8c", "at": "2026-10-04T15:58:08", "note": "G 트랙 g021_adr_fuel2"}
+{"id": "g022_org_ce", "sha": "d50318e962e685272b7dc2779f9b719ddd041a15291ffffcb90bb896dc2698aa", "at": "2026-10-04T15:58:08", "note": "G 트랙 g022_org_ce"}
+{"id": "h101_pb_limit", "sha": "9022b55d2e204deb3bafa45edde15aba3b42ce54e006f17c81c5582b234fd8c6", "at": "2026-10-04T16:20:49", "note": "H 묶음1 h101_pb_limit"}
+{"id": "h102_pb_vwap_limit", "sha": "f46774a1027fb2d148a5e7b124cebe17e2e67d425357c15cc7fa4dc96dd5577d", "at": "2026-10-04T16:20:50", "note": "H 묶음1 h102_pb_vwap_limit"}
+{"id": "h103_f052_limit", "sha": "9f92fe5ddb1dad2742ab3326e5140fb10fbabe092994c32eaa7e9f8256fa768c", "at": "2026-10-04T16:20:50", "note": "H 묶음1 h103_f052_limit"}
+{"id": "h104_f011_limit", "sha": "d6531550da0e3321acf3005d64e6741cadaacc5ba86de3054f530e322a3df040", "at": "2026-10-04T16:20:50", "note": "H 묶음1 h104_f011_limit"}
+{"id": "h105_trend_day_pb", "sha": "51ce5b7362c402d686ab80cf2408e2de7fa0ca30a6711b2676e3c6f0672b762d", "at": "2026-10-04T16:24:42", "note": "H 묶음2 h105_trend_day_pb"}
+{"id": "h106_noise_stop", "sha": "a1ba0d146d1c3d9f3c12fd2d2dbd0e497486394c99fd37ccc2974b86ef215c9c", "at": "2026-10-04T16:24:42", "note": "H 묶음2 h106_noise_stop"}
+{"id": "h107_orb30_retest", "sha": "4b8c82c33ee3d5614781c470fd2983df8b0a472bf5f420451ee2c6b4fbd94085", "at": "2026-10-04T16:24:42", "note": "H 묶음2 h107_orb30_retest"}
+{"id": "h108_gap_pull", "sha": "28aff9305f5caa40a96634d20680e23882e73bde4776ebec6875d08b1c323779", "at": "2026-10-04T16:24:42", "note": "H 묶음2 h108_gap_pull"}
+{"id": "h109_open_test_limit", "sha": "87e2e4e7fe09931e194f8bf806b48877d19e336987482774f4a9063b87ab4cdc", "at": "2026-10-04T16:28:10", "note": "H 묶음3 h109_open_test_limit"}
+{"id": "h110_adr_fuel_limit", "sha": "2440bd7e6dee22b34aeaf9bb9087a981e7da1f4577e72b484b04b7b352f60cd8", "at": "2026-10-04T16:28:10", "note": "H 묶음3 h110_adr_fuel_limit"}
+{"id": "h111_pdl_limit", "sha": "64c0c90ed2486f64954e5f2bf119147507376701a6f3f05e144e718dafdebe70", "at": "2026-10-04T16:28:11", "note": "H 묶음3 h111_pdl_limit"}
+{"id": "h112_vwap_2sd_limit", "sha": "667de394d7335cc4f56f6543e2dc6c76e2e60c9f8712ef2578514a945a1bec87", "at": "2026-10-04T16:28:11", "note": "H 묶음3 h112_vwap_2sd_limit"}
+{"id": "h113_pb_limit2", "sha": "434cdd2d9527d5413f8cb9ecd3707f339e980e8092e06bcf8b29ebe4e1acc68e", "at": "2026-10-04T16:31:22", "note": "H 묶음4 h113_pb_limit2"}
+{"id": "h114_f052_limit2", "sha": "4cd969ae045d067ef69443996602c5c4a9db96d07a81302014a7a4bb42d9d926", "at": "2026-10-04T16:31:22", "note": "H 묶음4 h114_f052_limit2"}
+{"id": "h115_ema20_limit", "sha": "b2c815dd489b80336908e405d5c19c65d3c8e43757f818ab170c76813a41d188", "at": "2026-10-04T16:31:22", "note": "H 묶음4 h115_ema20_limit"}
+{"id": "h116_vwap_reclaim_limit", "sha": "cbfb808f027ab335f962500f539a540df25312d9297e9ffdca97592b75308eab", "at": "2026-10-04T16:31:22", "note": "H 묶음4 h116_vwap_reclaim_limit"}
+{"id": "h117_f011_limit2", "sha": "e993e5f8de13ca732c2d48734f7bb3dd045d5a0b35654a60f7c83e321f7ec012", "at": "2026-10-04T16:34:28", "note": "H 묶음5 h117_f011_limit2"}
+{"id": "h118_d001_limit", "sha": "5bc56ff38f074c123fb506f6cca3d8d7338dacd76a7d5d9ad02d30011432f751", "at": "2026-10-04T16:34:28", "note": "H 묶음5 h118_d001_limit"}
+{"id": "h119_d002_limit", "sha": "c99c7d83960e6c9a34f67c000761fb30249485d852da0e6246919fe7b9015ff4", "at": "2026-10-04T16:34:29", "note": "H 묶음5 h119_d002_limit"}
+{"id": "h120_pb_vwaptest", "sha": "16a6bbf2eeea2b335bb824529b7f297195aa1b4ea41aa087b868e7ea9021fdd4", "at": "2026-10-04T16:34:29", "note": "H 묶음5 h120_pb_vwaptest"}
+{"id": "h121_pb_allday_limit", "sha": "ec098de3b527f2078cf20d187e9abaa0a85c3ac87f32988aec3aa9f6b2c5b984", "at": "2026-10-04T16:38:07", "note": "H 묶음6 h121_pb_allday_limit"}
+{"id": "h122_cam_limit", "sha": "3e6f75146f0f547b91bee88e0a2417827c4b28495b3165484de3c4455af36bb7", "at": "2026-10-04T16:38:07", "note": "H 묶음6 h122_cam_limit"}
+{"id": "h123_pivot_limit", "sha": "3bb83ccd12141d73b7c4a901a8d6c293a8d0ad0edfa672612682ee9aca1679a5", "at": "2026-10-04T16:38:07", "note": "H 묶음6 h123_pivot_limit"}
+{"id": "h124_open_dip_limit", "sha": "cc6d94139077958dd47f680cd48551c21f2bdfeae745d1c6dfb9b346f0108b4c", "at": "2026-10-04T16:38:07", "note": "H 묶음6 h124_open_dip_limit"}
+{"id": "y001_f2_dbl_oneway", "sha": "36ddc4de71715cefeb746c996fee105698306faac71f3969b95fcbefebf6f705", "at": "2026-10-14T19:26:57", "note": "EYE 묶음2 y001_f2_dbl_oneway"}
+{"id": "y002_f3_dbl_top_short", "sha": "e8d52b5cde593ce2a336fb0d85a29039d20c71a339dc78daff2353ad5a26b77a", "at": "2026-10-14T19:26:58", "note": "EYE 묶음2 y002_f3_dbl_top_short"}
+{"id": "y003_g2_supertrend_vwap", "sha": "4eeacfe23050c591f17c0c35b43f47d2312484f3c84832838098137d74eb2f83", "at": "2026-10-14T19:26:58", "note": "EYE 묶음2 y003_g2_supertrend_vwap"}
+{"id": "y004_f4_bounce_fail", "sha": "6b386076c87bbaf7469c69debbe20d39e4482d0dac5d8160503cfdf0db438fd6", "at": "2026-10-14T19:31:05", "note": "EYE 묶음3 y004_f4_bounce_fail"}
+{"id": "y005_f5_noise_break", "sha": "70614488aad0df3a404fab0558a4aeaf465bd1b2e71015407627a9307f82c545", "at": "2026-10-14T19:31:18", "note": "EYE 묶음3 y005_f5_noise_break"}
+{"id": "y006_g3_heikin_run3", "sha": "f382e9f56c811bc4a65270f24fae69e0a7b5aca4349025d9d59cf62282ef4700", "at": "2026-10-14T19:31:29", "note": "EYE 묶음3 y006_g3_heikin_run3"}
+{"id": "y007_f4b_pullback_early", "sha": "3cd2101efbfb3ce0f777a4fb6a435f5e2dd5e36472789357260f67975e0f4156", "at": "2026-10-14T19:36:06", "note": "EYE 묶음4 y007_f4b_pullback_early"}
+{"id": "y008_f6_oneway_pullback", "sha": "7f493ebb3ce8eb817712fedba967264212185ce299987c359790c81bc6abcbb7", "at": "2026-10-14T19:36:32", "note": "EYE 묶음4 y008_f6_oneway_pullback"}
+{"id": "y009_g8_kalman_aroon", "sha": "18c7d907da5650a2ea3504e1b0f142e64f4500f69aee8586d066836b46224e7b", "at": "2026-10-14T19:36:57", "note": "EYE 묶음4 y009_g8_kalman_aroon"}
+{"id": "y010_f8_day_stop", "sha": "d537f32881487159be664e9dc6ca7137844746713aa7ee28b4b024ae672d44e5", "at": "2026-10-14T19:42:45", "note": "EYE 묶음5 y010_f8_day_stop"}
+{"id": "y011_f8_swing_cap4", "sha": "c1dba88ca976d489731d48e607670668b80a811e659cae528e6bc3ccf9b389b3", "at": "2026-10-14T19:42:57", "note": "EYE 묶음5 y011_f8_swing_cap4"}
+{"id": "y012_g0_null_baseline", "sha": "f7ece188fa2b52085d31fdb0aae53cc1043aacdf242756d59b8ee3ce91dd4996", "at": "2026-10-14T19:43:11", "note": "EYE 묶음5 y012_g0_null_baseline"}
+{"id": "y013_f1c_second_touch", "sha": "8d8792a45b89d1135e913edcfed363787082fc85a8adff79d7959b208e231726", "at": "2026-10-14T19:52:56", "note": "EYE 묶음6 y013_f1c_second_touch"}
+{"id": "y014_f1d_second_touch_nowick", "sha": "4164107fff2116881e5e809c008753061410e995f57cbcd6e692200037f46d08", "at": "2026-10-14T19:53:07", "note": "EYE 묶음6 y014_f1d_second_touch_nowick"}
+{"id": "y015_f1e_dblbottom_fail_short", "sha": "e6716a08c437b2c6e100225a8e61a857114b5857ca375859ead0c20f94c3c345", "at": "2026-10-14T19:54:42", "note": "EYE 묶음6 y015 (y013 반대, 사후 착시 높음)"}
+{"id": "y016_f11a_dblfail_short_pm1", "sha": "645fa8096f77f293c407e1cd958e7ccf6454df5217e58d80ab648a169ba8c0d7", "at": "2026-10-14T20:01:53", "note": "EYE 묶음7 y016_f11a_dblfail_short_pm1"}
+{"id": "y017_f11b_oneway_pm15", "sha": "8fc51b769756e796e7e8c519fad7055871118c789b6bfb7e0baff36a35682f56", "at": "2026-10-14T20:02:03", "note": "EYE 묶음7 y017_f11b_oneway_pm15"}
+{"id": "y018_g0b_null_pm1", "sha": "0a553b4c3ca28f3e358f6ecbf64fe8c9f1cab2515683bda83fb142e6520c68b6", "at": "2026-10-14T20:02:15", "note": "EYE 묶음7 y018_g0b_null_pm1"}
+{"id": "y019_f12a_pb_allday_cleanwick", "sha": "9da2b3593f695c6607fc29509670297cc262493fa986943fa75db9d0b33364d9", "at": "2026-10-14T20:05:43", "note": "EYE 묶음8 y019_f12a_pb_allday_cleanwick"}
+{"id": "y020_f12b_pb_allday_plain", "sha": "8aff29e22fd1761787dd49a8506eb61a906118a198a6676c604d3d55c6bc8312", "at": "2026-10-14T20:05:55", "note": "EYE 묶음8 y020_f12b_pb_allday_plain"}
+{"id": "y021_f12c_pb_window_cleanwick", "sha": "b1f5c47a070204435f4b5a3f0f457ed33eab68c455734430e5f2c77a0a1db6c0", "at": "2026-10-14T20:11:58", "note": "EYE 묶음9 y021_f12c_pb_window_cleanwick"}
+{"id": "y022_f12d_pb_window_plain", "sha": "ffa4b70e3c5267ea0a4e81e732eb419d42bcb035ecda26d2dc4b8ef81ec9d223", "at": "2026-10-14T20:12:08", "note": "EYE 묶음9 y022_f12d_pb_window_plain"}
+{"id": "y023_f7_pb_confirm_bar", "sha": "7df88327716cab16fe36d2b76978840b4643eec2f9db77e6515b72001fa9f6c8", "at": "2026-10-14T20:12:17", "note": "EYE 묶음9 y023_f7_pb_confirm_bar"}
+{"id": "y024_g9_pb_window_repeat4", "sha": "649b3d2bd157f90024040aa02286bc2473134a8162fce070fc1385a56c3f49d1", "at": "2026-10-14T20:15:48", "note": "EYE 묶음10 y024_g9_pb_window_repeat4"}
+{"id": "y025_g9b_pb_window_cleanwick_repeat4", "sha": "1cb3ed8b530d252d5cf1d6e4867f398e91092b3d1f5dd4a99d6cc39bc88895fc", "at": "2026-10-14T20:15:57", "note": "EYE 묶음10 y025_g9b_pb_window_cleanwick_repeat4"}
+{"id": "y026_f13a_pb_peers_agree", "sha": "f155046e10f333208574a0a16dce3a656bdf1ce824f81efddfbd1f489c762dc6", "at": "2026-10-14T20:19:48", "note": "EYE 묶음11 y026_f13a_pb_peers_agree"}
+{"id": "y027_f13b_pb_peers_diverge", "sha": "ede1186655406f799f70726655524f9f690571742864026bfeb3c84717bb46de", "at": "2026-10-14T20:20:31", "note": "EYE 묶음11 y027_f13b_pb_peers_diverge"}
+{"id": "y028_f14a_pb_top_exit", "sha": "7a86d1316d5f3eb78d15ef82bd4d0ed4ce7348dfdb69bd23a5a69e9df14139f1", "at": "2026-10-14T20:28:46", "note": "EYE 묶음12 y028_f14a_pb_top_exit"}
+{"id": "y029_f14b_pb_mu_exit", "sha": "01f53ae614770b617c3f3ccf2f33350a430264a58eb0db25e4834f60b848bdd9", "at": "2026-10-14T20:28:56", "note": "EYE 묶음12 y029_f14b_pb_mu_exit"}
+{"id": "y030_g10_pb_vwap_or_ema21", "sha": "4c0a2842ff049ff96d2feddbc2e571716bd4df4cb5146672749a33513da04249", "at": "2026-10-14T20:32:47", "note": "EYE 묶음12 y030"}
+{"id": "y031_g10b_pb_vwap_or_ema21_topexit", "sha": "3dcde52fc218c98cad5dd3716c7430b714053f2bd7c6e3141ef33ce7e005793e", "at": "2026-10-14T20:33:08", "note": "EYE 묶음12 y031"}
+{"id": "y032_g11_pb_tp2_hold60", "sha": "116e4ed3cc12e988e1b9a95b93b8e6c3bd36c9cf157bfdede8826c2f69edab74", "at": "2026-10-14T20:38:05", "note": "EYE 묶음13 y032_g11_pb_tp2_hold60"}
+{"id": "y033_g11b_pb_tp15_hold45", "sha": "8bf87b3f232feea5baaaa9f6f56336a24554638492c01a34f6569701873cf88c", "at": "2026-10-14T20:38:15", "note": "EYE 묶음13 y033_g11b_pb_tp15_hold45"}
+{"id": "y034_g12_pb_early10", "sha": "4e73f23c2fe73b101531dbc1cc3b8c1d5fea9e5ce1c65c20fc5690f105e81f7e", "at": "2026-10-14T20:38:24", "note": "EYE 묶음13 y034_g12_pb_early10"}
+{"id": "y035_g14_pb_move15", "sha": "087a10b096679849c3839c759a6a1bd52550e86934a251b17074e2d7712e1cde", "at": "2026-10-15T07:40:24", "note": "EYE 묶음14 y035_g14_pb_move15"}
+{"id": "y036_g14b_pb_touch06", "sha": "8de9ffd6bfb24e9aa4191e118e9a3b49481590f55739534ac7cc4253bc09c4ca", "at": "2026-10-15T07:40:45", "note": "EYE 묶음14 y036_g14b_pb_touch06"}
+{"id": "y037_g14c_pb_nabove2", "sha": "b74bed6d7f0497b6ad5b141e50d6f868897693b5e3f30c645ee5545d03a4d9a8", "at": "2026-10-15T07:41:05", "note": "EYE 묶음14 y037_g14c_pb_nabove2"}
+{"id": "y038_g15_pb_nobull", "sha": "8dbb77297c057c095aa94a025d5d60de51424b93f4be18240f78458c44645c6e", "at": "2026-10-15T07:46:38", "note": "EYE 묶음15 y038_g15_pb_nobull"}
+{"id": "y039_g15b_pb_touch06_nobull", "sha": "b7335bead4b3a5e8c3699ff4fe9205e3d4d267753a687044cda30eac22506bfb", "at": "2026-10-15T07:46:50", "note": "EYE 묶음15 y039_g15b_pb_touch06_nobull"}
+{"id": "y040_f15_pb_open30color4", "sha": "c29148e184a245aaecafca3b618f45333a8b1a04e2a07e0adf4fe38f2a849a6d", "at": "2026-10-15T07:47:02", "note": "EYE 묶음15 y040_f15_pb_open30color4"}
+{"id": "y041_g16_soxx_signal", "sha": "4262e86d9cfabe25be74eca119c82820c1ff30d3d60a179fd0ebd047cf9b9dbf", "at": "2026-10-15T07:50:29", "note": "EYE 묶음16 y041_g16_soxx_signal"}
+{"id": "y042_g16b_soxx_signal_touch2", "sha": "b58d9b3812b4986fa5921c522853df941d4c683c1e4381b8f3eabaaee72bce31", "at": "2026-10-15T07:51:03", "note": "EYE 묶음16 y042_g16b_soxx_signal_touch2"}
+{"id": "y043_g17_pb_touch_atr045", "sha": "658a5cbfa9f817a00af2c396ed81b7d8e6e9105f424b35e44fd5e26d4048a515", "at": "2026-10-15T07:51:29", "note": "EYE 묶음16 y043_g17_pb_touch_atr045"}
+{"id": "y044_f16_touch06_cleanwick", "sha": "ed43e638911c4da002088f7ded70484b9d416c6df9412b30371e84d47cff85a5", "at": "2026-10-15T07:55:57", "note": "EYE 묶음17 y044"}
+{"id": "y045_f16b_touch08_cleanwick", "sha": "aa3330f06419a3dc54c8341353466c0bac16429ff0b8026227f9b0b9ead7dc79", "at": "2026-10-15T08:06:14", "note": "EYE 묶음17 y045_f16b_touch08_cleanwick"}
+{"id": "y046_f16c_vwap_or_ema21_touch06_cleanwick", "sha": "cc5ae85d9e17efb00eff1ade546c84b706e05a3ae8b676c4719e1f65ba3e92d0", "at": "2026-10-15T08:06:49", "note": "EYE 묶음17 y046_f16c_vwap_or_ema21_touch06_cleanwick"}
+{"id": "y047_f17_pullback_early_cleanwick", "sha": "a95eca19b4b569b722711bf43f6621a551e1eba8cc320d56aed748fd93ae4f1b", "at": "2026-10-15T08:17:13", "note": "EYE 묶음18 y047_f17_pullback_early_cleanwick"}
+{"id": "y048_f17b_second_touch_cleanwick", "sha": "1d5e029c6e94c360ac25e63f5d31eac752cd658db391e8a10916c3593477913b", "at": "2026-10-15T08:17:56", "note": "EYE 묶음18 y048_f17b_second_touch_cleanwick"}
+{"id": "y049_f17c_oneway_pullback_cleanwick", "sha": "6eccbcf3197d20f7d4a120cf19d16f3f2c2f106dab80c0e66fd7ee07d928f8e6", "at": "2026-10-15T08:18:29", "note": "EYE 묶음18 y049_f17c_oneway_pullback_cleanwick"}
+{"id": "y050_g18_xsym_wick", "sha": "6ecf9ef313e1b8ac206dbe6a2e14173afcbf4c7ef829cd18763c77f121c52b48", "at": "2026-10-15T10:05:10", "note": "EYE 묶음19 y050"}
+{"id": "y051_f18_continuation_flag", "sha": "f9cc2b93bca5a0695415a21ea082ec539e2a1a873e29459fc1b4353b69dfd7de", "at": "2026-10-15T10:06:39", "note": "EYE 묶음19 y051_f18_continuation_flag"}
+{"id": "y052_f18b_continuation_flag_nowick", "sha": "14e4ab7b6494beed4cc71ff51b4436fc30c05d58aefcc3cf7f0f4dbe3d38d8cc", "at": "2026-10-15T10:07:10", "note": "EYE 묶음19 y052_f18b_continuation_flag_nowick"}
+{"id": "y053_f19_touch08_cleanwick_room", "sha": "411dd3aa72a00a8f8b48d90b5f4ca539ce921c8d59b4427e200c7ea4c5f42483", "at": "2026-10-15T10:10:41", "note": "EYE 묶음20 y053_f19_touch08_cleanwick_room"}
+{"id": "y054_f19b_touch08_cleanwick_topexit", "sha": "46b90f3167b3cde8e08ed4fc38b2ea00b62a4928c85edac1cd8774ad6c9633da", "at": "2026-10-15T10:11:09", "note": "EYE 묶음20 y054_f19b_touch08_cleanwick_topexit"}
+{"id": "y055_g20_touch08_cleanwick_delay2", "sha": "8b63d54b45a2ebbf0f780d22aa5b0963367e392fc9a6c354727f7ccd9c1365f9", "at": "2026-10-15T10:14:09", "note": "EYE 묶음21 y055_g20_touch08_cleanwick_delay2"}
+{"id": "y056_g20b_touch08_cleanwick_delay5", "sha": "3296425d3474ae61972248adb803574e97763ba612dc0c44eed9176ae456b80d", "at": "2026-10-15T10:14:36", "note": "EYE 묶음21 y056_g20b_touch08_cleanwick_delay5"}
+{"id": "y057_g20b_touch08_cleanwick_delay5b", "sha": "968c3083695fcf8379392688568f8ef92bae021c05b51e07d15b97074e672453", "at": "2026-10-15T10:15:04", "note": "EYE 묶음21 y057 (y056 재제출)"}
+{"id": "y058_g21_touch08_cleanwick_smin10", "sha": "5b52b18a4a20487879eceb6727d267a51151c62d53c7c8240206947bd426d6cf", "at": "2026-10-15T10:17:27", "note": "EYE 묶음22 y058_g21_touch08_cleanwick_smin10"}
+{"id": "y059_g21b_touch08_cleanwick_stop20_30", "sha": "f7233382251a0969a8dabfb3931a2939be775050b2c8dc584c477448a5783f04", "at": "2026-10-15T10:17:58", "note": "EYE 묶음22 y059_g21b_touch08_cleanwick_stop20_30"}
+{"id": "y060_f20_touch08_cleanwick_first1", "sha": "1098d3b78f233ce55535f51b1262ab8f11e89138f81af1fd119684ad309f9b61", "at": "2026-10-15T10:18:31", "note": "EYE 묶음22 y060_f20_touch08_cleanwick_first1"}
+{"id": "y061_f21_touch08_cleanwick_longonly", "sha": "76f86c14080c2f246f390a6da12718d1977f5b0cf2b8145a455833f99ef5f33e", "at": "2026-10-15T10:21:50", "note": "EYE 묶음23 y061_f21_touch08_cleanwick_longonly"}
+{"id": "y062_f21b_touch08_cleanwick_shortonly", "sha": "c2bf1f50d97c9ec66c8d95fcaec0035852e88b495dd848f7ccffc0a287cd60bd", "at": "2026-10-15T10:22:09", "note": "EYE 묶음23 y062_f21b_touch08_cleanwick_shortonly"}
+{"id": "y064_f23_triple_bottom_long", "sha": "f28e6d5cc53cecbef724346b752d48f3f7c910dc8840a06e081af6cb12ac369f", "at": "2026-10-15T17:18:45", "note": "EYE 묶음24 y064_f23_triple_bottom_long"}
+{"id": "y065_f22_aroon_short_noretest", "sha": "eeb80b64d0a352945522eb442db8fa2fbba99d7b10b10ccda92e74f7690bcac3", "at": "2026-10-15T17:19:05", "note": "EYE 묶음24 y065_f22_aroon_short_noretest"}
+{"id": "y066_g23_aroon_base", "sha": "f5c58d90fd28ec9a08cd48f3683bd1a54dc9ee09f109020a7ca6df0bd2ba05ad", "at": "2026-10-15T17:19:25", "note": "EYE 묶음24 y066_g23_aroon_base"}
+{"id": "y067_f24_triple_bottom_ctx", "sha": "121b74d3dcdac9780400ece98c5270118470906f4686f846885b7e2be354ecbd", "at": "2026-10-15T17:25:15", "note": "F24 삼중바닥 롱 + 맥락(시가+2%↑, VWAP 위)"}
+{"id": "y068_f25_aroon_short_belowvwap", "sha": "639b74219dec91b8b9865b1f446280da79e73df142e2847dddf736205a1d7779", "at": "2026-10-15T17:25:15", "note": "F25 아룬 숏 VWAP 아래만"}
+{"id": "y069_g24_aroon_trendalign", "sha": "d88dba0c4c4d0ac238e7d7726912cdfee7c3191e2614b629c7badbd34e1d4605", "at": "2026-10-15T17:25:15", "note": "G24 아룬 양방향 + 추세 정렬"}
+{"id": "y070_f26_aroon_tiefirst", "sha": "569181568c433566572b17422be051c62b1b0552e2b1ccd1bd69cc11a464b142", "at": "2026-10-15T17:29:34", "note": "y070_f26_aroon_tiefirst"}
+{"id": "y071_f27_aroon_closebreak", "sha": "e8775e2691f85856decb33a84a548cac286b7b14747d62be40090b48c97a9be9", "at": "2026-10-15T17:29:46", "note": "y071_f27_aroon_closebreak"}
+{"id": "y072_g25_or30_retest_wick", "sha": "a1fa1c780f28177fa110622cffce231c8b91678141fa449983b9db3be9020ebf", "at": "2026-10-15T17:29:58", "note": "y072_g25_or30_retest_wick"}
+{"id": "y073_f28_touch08_strongday", "sha": "c060d3839a93c51d2d33790aa3d7068bef2eb1f3df7a1223f48d4c371d89d411", "at": "2026-10-15T17:33:58", "note": "y073_f28_touch08_strongday"}
+{"id": "y074_g26_touch08_gapalign", "sha": "2ad1ffacf4f56197375fdc5bef224023ffed8f88466edb369a07bedf5d3599c2", "at": "2026-10-15T17:34:06", "note": "y074_g26_touch08_gapalign"}
+{"id": "y075_g27_touch08_prevalign", "sha": "10f2ad34a4c61a79da157b558175b5347811c552acc2abd66c3cb9ac0eb3d56c", "at": "2026-10-15T17:34:17", "note": "y075_g27_touch08_prevalign"}

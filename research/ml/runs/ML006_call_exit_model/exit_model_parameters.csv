@@ -1,0 +1,17 @@
+﻿parameter,value
+expected_hold_advantage_if_trigger_R_threshold,0.0
+mean_advantage_hold_better_R,0.38352957731094417
+mean_advantage_exit_now_better_R,-0.4621911798906403
+coef:side,0.05409215641188426
+coef:profit_close,0.18357009915219896
+coef:mfe,-0.1594530458981109
+coef:age_norm,0.042067793315488815
+coef:wick_share,-0.1968924208080322
+coef:signal_vol_mult,-0.2097988133453951
+coef:signal_body_oriented,0.03543386576906039
+coef:confirm_body_oriented,0.033264595430152755
+coef:confirm_ret1_oriented,0.03543386576906039
+coef:confirm_ret5_oriented,0.06382817994078797
+coef:confirm_range,0.3026858289780528
+coef:confirm_vol_mult,-0.2275118915477055
+coef:minute_norm,0.15931482875975983

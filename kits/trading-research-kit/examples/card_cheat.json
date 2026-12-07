@@ -1,0 +1,32 @@
+{
+  "name": "cheat_v1",
+  "family": "cheat",
+  "source": "Example: a '90% win rate' backtest that secretly uses future prices",
+  "rule_text": "Enter in the direction of the price 5 minutes ahead (deliberate look-ahead bug)",
+  "strategy_file": "strat_cheat.py",
+  "params": {
+    "fast": 9,
+    "slow": 21,
+    "start": "10:00",
+    "end": "15:00"
+  },
+  "exit": {
+    "stop_pct": 0.5,
+    "take_pct": 1.0,
+    "max_hold_bars": 60,
+    "session_close": "15:55"
+  },
+  "cost_pct": 0.15,
+  "max_trades_per_day": 1,
+  "periods": {
+    "search": [
+      "2021-01-04",
+      "2021-12-31"
+    ],
+    "confirm": [
+      "2022-01-01",
+      "2022-06-30"
+    ]
+  },
+  "warmup_days": 5
+}

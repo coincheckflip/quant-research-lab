@@ -1,0 +1,14 @@
+soxx own_lab_m9 rc=0
+soxx own_lab rc=0
+soxl own_lab_m9 rc=0
+soxl own_lab rc=0
+soxx own_lab_m rc=0
+soxl own_lab_m rc=0
+soxx n_r1 rc=0
+soxl n_r1 rc=0
+soxx n_forward2 rc=0
+soxl n_forward2 rc=0
+soxx n_r3 rc=0
+soxl n_r3 rc=0
+soxx n_forward rc=0
+soxl n_forward rc=0

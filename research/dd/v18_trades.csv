@@ -1,0 +1,159 @@
+﻿날짜,요일,그날R(평균),누적R,고점대비R,조합수,조합들(이름:R:방향)
+2025-04-01,화,-1.01,-1.01,-1.01,5,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|PYR_EOD:-1.53:숏 / EMA9_20_CROSS|MKT|BAR|vix_hi|both|PYR_EOD:-1.72:롱 / EMA9_20_CROSS|MKT|BAR|gap>=1%|both|PYR_EOD:-1.72:롱 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|EOD:-1.00:숏 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:+0.94:숏
+2025-04-02,수,1.427,0.42,0.0,3,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|PYR_EOD:+0.53:숏 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|EOD:+1.05:숏 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:+2.70:숏
+2025-04-04,금,-0.868,-0.45,-0.87,5,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|PYR_EOD:-0.51:숏 / EMA9_20_CROSS|MKT|BAR|vix_hi|both|PYR_EOD:-1.02:롱 / EMA9_20_CROSS|MKT|BAR|gap>=1%|both|PYR_EOD:-1.02:롱 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|EOD:-1.02:숏 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:-0.75:숏
+2025-04-07,월,-0.169,-0.62,-1.04,3,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|PYR_EOD:-0.77:롱 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|EOD:-1.04:롱 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:+1.30:롱
+2025-04-08,화,2.364,1.74,0.0,5,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|PYR_EOD:-0.96:숏 / EMA9_20_CROSS|MKT|BAR|vix_hi|both|PYR_EOD:-1.06:숏 / EMA9_20_CROSS|MKT|BAR|gap>=1%|both|PYR_EOD:-1.06:숏 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|EOD:+10.69:숏 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:+4.20:숏
+2025-04-09,수,5.178,6.92,0.0,5,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|PYR_EOD:-0.69:롱 / EMA9_20_CROSS|MKT|BAR|vix_hi|both|PYR_EOD:-1.04:숏 / EMA9_20_CROSS|MKT|BAR|gap>=1%|both|PYR_EOD:-1.04:숏 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|EOD:+19.04:롱 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:+9.61:롱
+2025-04-10,목,-0.926,6.0,-0.93,3,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|PYR_EOD:-0.71:롱 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|EOD:-1.03:롱 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:-1.03:롱
+2025-04-11,금,-0.842,5.15,-1.77,5,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|PYR_EOD:-0.74:숏 / EMA9_20_CROSS|MKT|BAR|vix_hi|both|PYR_EOD:-0.70:롱 / EMA9_20_CROSS|MKT|BAR|gap>=1%|both|PYR_EOD:-0.70:롱 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|EOD:-1.04:숏 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:-1.04:숏
+2025-04-14,월,-0.919,4.24,-2.69,5,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|PYR_EOD:-1.04:롱 / EMA9_20_CROSS|MKT|BAR|vix_hi|both|PYR_EOD:-0.73:숏 / EMA9_20_CROSS|MKT|BAR|gap>=1%|both|PYR_EOD:-0.73:숏 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|EOD:-1.04:롱 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:-1.04:롱
+2025-04-15,화,-0.11,4.13,-2.8,5,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|PYR_EOD:+0.09:숏 / EMA9_20_CROSS|MKT|BAR|vix_hi|both|PYR_EOD:-1.16:숏 / EMA9_20_CROSS|MKT|BAR|gap>=1%|both|PYR_EOD:-1.16:숏 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|EOD:+0.54:숏 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:+1.14:숏
+2025-04-16,수,1.308,5.43,-1.49,3,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|PYR_EOD:-1.32:숏 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|EOD:-0.98:숏 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:+6.23:숏
+2025-04-17,목,-1.093,4.34,-2.58,5,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|PYR_EOD:-1.08:숏 / EMA9_20_CROSS|MKT|BAR|vix_hi|both|PYR_EOD:-1.11:숏 / EMA9_20_CROSS|MKT|BAR|gap>=1%|both|PYR_EOD:-1.11:숏 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|EOD:-1.08:숏 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:-1.08:숏
+2025-04-21,월,-1.271,3.07,-3.85,3,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|PYR_EOD:-1.65:롱 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|EOD:-1.08:롱 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:-1.08:롱
+2025-04-22,화,-1.389,1.68,-5.24,5,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|PYR_EOD:-2.39:롱 / EMA9_20_CROSS|MKT|BAR|vix_hi|both|PYR_EOD:-1.16:숏 / EMA9_20_CROSS|MKT|BAR|gap>=1%|both|PYR_EOD:-1.16:숏 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|EOD:-1.12:롱 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:-1.12:롱
+2025-04-23,수,-1.16,0.52,-6.4,2,EMA9_20_CROSS|MKT|BAR|vix_hi|both|PYR_EOD:-1.16:숏 / EMA9_20_CROSS|MKT|BAR|gap>=1%|both|PYR_EOD:-1.16:숏
+2025-04-24,목,-0.449,0.07,-6.85,3,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|PYR_EOD:-1.09:롱 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|EOD:-1.09:롱 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:+0.84:롱
+2025-04-25,금,-1.125,-1.05,-7.98,1,EMA9_20_CROSS|MKT|BAR|gap>=1%|both|PYR_EOD:-1.12:롱
+2025-04-29,화,-1.117,-2.17,-9.09,1,EMA9_20_CROSS|MKT|BAR|gap>=1%|both|PYR_EOD:-1.12:롱
+2025-04-30,수,-1.458,-3.63,-10.55,4,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|PYR_EOD:-2.50:숏 / EMA9_20_CROSS|MKT|BAR|gap>=1%|both|PYR_EOD:-1.09:롱 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|EOD:-1.12:숏 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:-1.12:숏
+2025-05-01,목,-0.443,-4.07,-10.99,1,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:-0.44:롱
+2025-05-02,금,-0.074,-4.15,-11.07,4,NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_TRAIL:+1.03:롱 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_TRAIL:+0.89:롱 / NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_EOD:-1.11:롱 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_EOD:-1.11:롱
+2025-05-08,목,-1.053,-5.2,-12.12,4,NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_TRAIL:-1.05:롱 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_TRAIL:-1.05:롱 / NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_EOD:-1.05:롱 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_EOD:-1.05:롱
+2025-05-12,월,-1.053,-6.25,-13.18,4,NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_TRAIL:-1.05:롱 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_TRAIL:-1.05:롱 / NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_EOD:-1.05:롱 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_EOD:-1.05:롱
+2025-05-13,화,1.935,-4.32,-11.24,5,NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_TRAIL:+2.77:롱 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_TRAIL:+2.63:롱 / NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_EOD:+2.74:롱 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_EOD:+2.60:롱 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:-1.06:숏
+2025-05-14,수,-0.107,-4.42,-11.35,1,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:-0.11:숏
+2025-05-16,금,-1.067,-5.49,-12.41,5,NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_TRAIL:-1.05:숏 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_TRAIL:-1.05:숏 / NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_EOD:-1.05:숏 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_EOD:-1.05:숏 / MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:-1.12:숏
+2025-05-19,월,-1.14,-6.63,-13.55,1,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:-1.14:롱
+2025-05-21,수,-0.581,-7.21,-14.13,4,NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_TRAIL:+0.89:숏 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_TRAIL:-1.05:롱 / NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_EOD:-1.11:숏 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_EOD:-1.05:롱
+2025-05-27,화,-0.392,-7.6,-14.53,4,NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_TRAIL:+0.39:롱 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_TRAIL:+0.25:롱 / NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_EOD:-1.11:롱 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_EOD:-1.11:롱
+2025-05-29,목,-1.16,-8.76,-15.69,1,MACD_HIST_FLIP|MKT|BAR|move30>=1.5%|both|T90:-1.16:숏
+2025-05-30,금,4.885,-3.88,-10.8,4,NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_TRAIL:+7.28:숏 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_TRAIL:+7.12:숏 / NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_EOD:+2.65:숏 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_EOD:+2.48:숏
+2025-06-02,월,-1.053,-4.93,-11.86,4,NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_TRAIL:-1.05:롱 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_TRAIL:-1.05:롱 / NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_EOD:-1.05:롱 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_EOD:-1.05:롱
+2025-06-03,화,3.142,-1.79,-8.71,4,NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_TRAIL:+2.44:롱 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_TRAIL:+2.32:롱 / NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_EOD:+3.96:롱 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_EOD:+3.85:롱
+2025-06-09,월,-1.053,-2.84,-9.77,4,NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_TRAIL:-1.05:롱 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_TRAIL:-1.05:롱 / NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_EOD:-1.05:롱 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_EOD:-1.05:롱
+2025-07-02,수,0.457,-2.39,-9.31,1,NOISE|MKT|FIX1.5|atr_lo|both|PYR_TRAIL:+0.46:롱
+2025-07-08,화,-0.868,-3.25,-10.18,1,NOISE|MKT|FIX1.5|atr_lo|both|PYR_TRAIL:-0.87:롱
+2025-07-09,수,0.796,-2.46,-9.38,2,HMA_TURN|MKT|FIX1.5|ib30_wide|both|TP5_EOD:+0.80:롱 / HMA_TURN|MKT|BAR3|ib30_wide|both|TP5_EOD:+0.80:롱
+2025-07-10,목,-0.855,-3.31,-10.24,3,AVBF_PDH2|LIM-0.1%|BAR|move30>=1.5%|both|PYR_EOD:-1.16:숏 / HMA_TURN|MKT|FIX1.5|ib30_wide|both|TP5_EOD:-0.70:롱 / HMA_TURN|MKT|BAR3|ib30_wide|both|TP5_EOD:-0.70:롱
+2025-07-14,월,-0.009,-3.32,-10.25,2,HMA_TURN|MKT|FIX1.5|ib30_wide|both|TP5_EOD:-0.01:롱 / HMA_TURN|MKT|BAR3|ib30_wide|both|TP5_EOD:-0.01:롱
+2025-07-15,화,-1.053,-4.38,-11.3,2,HMA_TURN|MKT|FIX1.5|ib30_wide|both|TP5_EOD:-1.05:롱 / HMA_TURN|MKT|BAR3|ib30_wide|both|TP5_EOD:-1.05:롱
+2025-07-16,수,3.28,-1.1,-8.02,2,HMA_TURN|MKT|FIX1.5|ib30_wide|both|TP5_EOD:+3.28:롱 / HMA_TURN|MKT|BAR3|ib30_wide|both|TP5_EOD:+3.28:롱
+2025-07-21,월,-1.125,-2.22,-9.14,1,AVBF_PDH2|LIM-0.1%|BAR|move30>=1.5%|both|PYR_EOD:-1.12:숏
+2025-07-22,화,0.086,-2.13,-9.06,2,HMA_TURN|MKT|FIX1.5|ib30_wide|both|TP5_EOD:+0.09:롱 / HMA_TURN|MKT|BAR3|ib30_wide|both|TP5_EOD:+0.09:롱
+2025-07-23,수,-3.32,-5.45,-12.38,1,AVBF_PDH2|LIM-0.1%|BAR|move30>=1.5%|both|PYR_EOD:-3.32:롱
+2025-07-29,화,4.42,-1.03,-7.96,1,AVBF_PDH2|LIM-0.1%|BAR|move30>=1.5%|both|PYR_EOD:+4.42:숏
+2025-07-31,목,4.913,3.88,-3.04,2,NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_TRAIL:+5.00:숏 / NOISE|MKT|FIX1.5|atr_lo|both|PYR_TRAIL:+4.82:숏
+2025-08-01,금,-1.075,2.8,-4.12,1,FVG_RETRACE|MKT|BAR|vix_hi|both|EOD:-1.07:롱
+2025-08-05,화,-0.381,2.42,-4.5,3,NOISE|MKT|FIX1.5|dow_tue_thu|both|PYR_EOD:-1.11:숏 / NOISE|MKT|FIX1.5|dow_ex_mon_fri|both|PYR_EOD:-1.11:숏 / FVG_RETRACE|MKT|BAR|vix_hi|both|EOD:+1.07:롱
+2025-08-06,수,-1.057,1.37,-5.56,3,NOISE|MKT|FIX1.5|dow_tue_thu|both|PYR_EOD:-1.05:숏 / NOISE|MKT|FIX1.5|dow_ex_mon_fri|both|PYR_EOD:-1.05:숏 / FVG_RETRACE|MKT|BAR|vix_hi|both|EOD:-1.06:숏
+2025-08-07,목,-1.114,0.25,-6.67,1,FVG_RETRACE|MKT|BAR|vix_hi|both|EOD:-1.11:숏
+2025-08-08,금,-1.087,-0.84,-7.76,1,AVBF_PDH2|LIM-0.1%|BAR|move30>=1.5%|both|PYR_EOD:-1.09:숏
+2025-08-12,화,3.544,2.71,-4.21,2,NOISE|MKT|FIX1.5|dow_tue_thu|both|PYR_EOD:+3.54:롱 / NOISE|MKT|FIX1.5|dow_ex_mon_fri|both|PYR_EOD:+3.54:롱
+2025-08-19,화,2.002,4.71,-2.21,2,NOISE|MKT|FIX1.5|dow_tue_thu|both|PYR_EOD:+2.00:숏 / NOISE|MKT|FIX1.5|dow_ex_mon_fri|both|PYR_EOD:+2.00:숏
+2025-08-20,수,-1.031,3.68,-3.24,3,AVBF_PDH2|LIM-0.1%|BAR|move30>=1.5%|both|PYR_EOD:-0.99:롱 / NOISE|MKT|FIX1.5|dow_tue_thu|both|PYR_EOD:-1.05:숏 / NOISE|MKT|FIX1.5|dow_ex_mon_fri|both|PYR_EOD:-1.05:숏
+2025-08-22,금,-1.058,2.62,-4.3,2,AVBF_PDH2|LIM-0.1%|BAR|move30>=1.5%|both|PYR_EOD:-1.00:숏 / FVG_RETRACE|MKT|BAR|vix_hi|both|EOD:-1.11:롱
+2025-08-29,금,-0.999,1.62,-5.3,1,NOISE|LIM-0.1%|FIX1.5|atr_lo|both|PYR_TRAIL:-1.00:숏
+2025-09-03,수,-1.056,0.57,-6.36,5,AVBF_PDH2|LIM-0.1%|BAR|prev_up|both|PYR_EOD:-1.09:롱 / AVBF_PDH2|LIM-0.1%|BAR2|prev_up|both|PYR_EOD:-1.05:롱 / AVBF_PDH2|LIM-0.1%|BAR3|prev_up|both|PYR_EOD:-1.05:롱 / AVBF_PDH2|LIM-0.1%|FIX1.5|prev_up|both|PYR_EOD:-1.05:롱 / AVBF_PDH2|LIM-0.1%|FIX2.5|prev_up|both|PYR_EOD:-1.03:롱
+2025-09-09,화,0.474,1.04,-5.88,5,AVBF_PDH2|LIM-0.1%|BAR|prev_up|both|PYR_EOD:+0.95:롱 / AVBF_PDH2|LIM-0.1%|BAR2|prev_up|both|PYR_EOD:+0.39:롱 / AVBF_PDH2|LIM-0.1%|BAR3|prev_up|both|PYR_EOD:+0.39:롱 / AVBF_PDH2|LIM-0.1%|FIX1.5|prev_up|both|PYR_EOD:+0.39:롱 / AVBF_PDH2|LIM-0.1%|FIX2.5|prev_up|both|PYR_EOD:+0.24:롱
+2025-09-12,금,0.654,1.69,-5.23,5,AVBF_PDH2|LIM-0.1%|BAR|prev_up|both|PYR_EOD:+1.49:롱 / AVBF_PDH2|LIM-0.1%|BAR2|prev_up|both|PYR_EOD:+0.50:롱 / AVBF_PDH2|LIM-0.1%|BAR3|prev_up|both|PYR_EOD:+0.50:롱 / AVBF_PDH2|LIM-0.1%|FIX1.5|prev_up|both|PYR_EOD:+0.50:롱 / AVBF_PDH2|LIM-0.1%|FIX2.5|prev_up|both|PYR_EOD:+0.30:롱
+2025-09-16,화,0.454,2.15,-4.77,5,AVBF_PDH2|LIM-0.1%|BAR|prev_up|both|PYR_EOD:-1.16:롱 / AVBF_PDH2|LIM-0.1%|BAR2|prev_up|both|PYR_EOD:+0.95:롱 / AVBF_PDH2|LIM-0.1%|BAR3|prev_up|both|PYR_EOD:+0.95:롱 / AVBF_PDH2|LIM-0.1%|FIX1.5|prev_up|both|PYR_EOD:+0.95:롱 / AVBF_PDH2|LIM-0.1%|FIX2.5|prev_up|both|PYR_EOD:+0.57:롱
+2025-09-17,수,-0.141,2.01,-4.92,5,AVBF_PDH2|LIM-0.1%|BAR|prev_up|both|PYR_EOD:-0.16:숏 / AVBF_PDH2|LIM-0.1%|BAR2|prev_up|both|PYR_EOD:-0.15:숏 / AVBF_PDH2|LIM-0.1%|BAR3|prev_up|both|PYR_EOD:-0.15:숏 / AVBF_PDH2|LIM-0.1%|FIX1.5|prev_up|both|PYR_EOD:-0.15:숏 / AVBF_PDH2|LIM-0.1%|FIX2.5|prev_up|both|PYR_EOD:-0.09:숏
+2025-09-19,금,-0.805,1.2,-5.72,5,AVBF_PDH2|LIM-0.1%|BAR|prev_up|both|PYR_EOD:-1.12:롱 / AVBF_PDH2|LIM-0.1%|BAR2|prev_up|both|PYR_EOD:-1.05:롱 / AVBF_PDH2|LIM-0.1%|BAR3|prev_up|both|PYR_EOD:-1.05:롱 / AVBF_PDH2|LIM-0.1%|FIX1.5|prev_up|both|PYR_EOD:-1.05:롱 / AVBF_PDH2|LIM-0.1%|FIX2.5|prev_up|both|PYR_EOD:+0.25:롱
+2025-09-23,화,0.356,1.56,-5.36,5,AVBF_PDH2|LIM-0.1%|BAR|prev_up|both|PYR_EOD:-1.16:숏 / AVBF_PDH2|LIM-0.1%|BAR2|prev_up|both|PYR_EOD:+0.82:숏 / AVBF_PDH2|LIM-0.1%|BAR3|prev_up|both|PYR_EOD:+0.82:숏 / AVBF_PDH2|LIM-0.1%|FIX1.5|prev_up|both|PYR_EOD:+0.82:숏 / AVBF_PDH2|LIM-0.1%|FIX2.5|prev_up|both|PYR_EOD:+0.49:숏
+2025-09-26,금,2.258,3.82,-3.11,5,AVBF_PDH2|LIM-0.1%|BAR|prev_up|both|PYR_EOD:+3.30:롱 / AVBF_PDH2|LIM-0.1%|BAR2|prev_up|both|PYR_EOD:+2.22:롱 / AVBF_PDH2|LIM-0.1%|BAR3|prev_up|both|PYR_EOD:+2.22:롱 / AVBF_PDH2|LIM-0.1%|FIX1.5|prev_up|both|PYR_EOD:+2.22:롱 / AVBF_PDH2|LIM-0.1%|FIX2.5|prev_up|both|PYR_EOD:+1.33:롱
+2025-10-03,금,-1.061,2.75,-4.17,4,AVBF_PDH2|LIM-0.1%|BAR|prev_up|both|PYR_EOD:-1.09:롱 / AVBF_PDH2|LIM-0.1%|BAR3|prev_up|both|PYR_EOD:-1.05:롱 / AVBF_PDH2|LIM-0.1%|BAR2|prev_up|both|PYR_EOD:-1.05:롱 / AVBF_PDH2|LIM-0.1%|FIX1.5|prev_up|both|PYR_EOD:-1.05:롱
+2025-10-20,월,-1.062,1.69,-5.23,5,AVBF_PDH2|LIM-0.1%|BAR|prev_up|both|PYR_EOD:-1.10:숏 / AVBF_PDH2|LIM-0.1%|BAR3|prev_up|both|PYR_EOD:-1.05:숏 / AVBF_PDH2|LIM-0.1%|BAR2|prev_up|both|PYR_EOD:-1.05:숏 / AVBF_PDH2|LIM-0.1%|FIX1.5|prev_up|both|PYR_EOD:-1.05:숏 / AVBF_PDH2|MKT|FIX1.5|move30>=1.5%|both|PYR_EOD:-1.05:숏
+2025-10-21,화,-1.093,0.6,-6.32,5,AVBF_PDH2|LIM-0.1%|BAR|prev_up|both|PYR_EOD:-1.09:롱 / AVBF_PDH2|LIM-0.1%|BAR3|prev_up|both|PYR_EOD:-1.11:롱 / AVBF_PDH2|LIM-0.1%|BAR2|prev_up|both|PYR_EOD:-1.11:롱 / AVBF_PDH2|LIM-0.1%|FIX1.5|prev_up|both|PYR_EOD:-1.11:롱 / AVBF_PDH2|MKT|FIX1.5|move30>=1.5%|both|PYR_EOD:-1.05:롱
+2025-10-23,목,-1.053,-0.45,-7.38,1,AVBF_PDH2|MKT|FIX1.5|move30>=1.5%|both|PYR_EOD:-1.05:숏
+2025-10-28,화,-0.471,-0.93,-7.85,4,AVBF_PDH2|LIM-0.1%|BAR|prev_up|both|PYR_EOD:-1.16:숏 / AVBF_PDH2|LIM-0.1%|BAR3|prev_up|both|PYR_EOD:-0.24:숏 / AVBF_PDH2|LIM-0.1%|BAR2|prev_up|both|PYR_EOD:-0.24:숏 / AVBF_PDH2|LIM-0.1%|FIX1.5|prev_up|both|PYR_EOD:-0.24:숏
+2025-10-30,목,-1.107,-2.03,-8.95,1,AVBF_PDH2|MKT|FIX1.5|move30>=1.5%|both|PYR_EOD:-1.11:롱
+2025-11-04,화,-1.083,-3.12,-10.04,4,WEDGE_3PUSH|LIM_VWAP|BAR|gap_out_range|both|PYR_EOD:-1.08:롱 / WEDGE_3PUSH|LIM_VWAP|BAR|gap_out_range|both|TP5_EOD:-1.08:롱 / WEDGE_3PUSH|LIM_VWAP|BAR|gap>=1%|both|PYR_TRAIL:-1.08:롱 / WEDGE_3PUSH|MKT|BAR|gap_out_range|both|PYR_EOD:-1.08:롱
+2025-11-10,월,-1.152,-4.27,-11.19,4,WEDGE_3PUSH|LIM_VWAP|BAR|gap_out_range|both|PYR_EOD:-1.15:숏 / WEDGE_3PUSH|LIM_VWAP|BAR|gap_out_range|both|TP5_EOD:-1.15:숏 / WEDGE_3PUSH|LIM_VWAP|BAR|gap>=1%|both|PYR_TRAIL:-1.15:숏 / WEDGE_3PUSH|MKT|BAR|gap_out_range|both|PYR_EOD:-1.15:숏
+2025-11-11,화,3.918,-0.35,-7.27,1,WEDGE_3PUSH|LIM_VWAP|BAR|gap>=1%|both|PYR_TRAIL:+3.92:숏
+2025-11-12,수,-1.102,-1.45,-8.37,1,WEDGE_3PUSH|LIM_VWAP|BAR|gap>=1%|both|PYR_TRAIL:-1.10:롱
+2025-11-13,목,-1.051,-2.5,-9.43,4,WEDGE_3PUSH|LIM_VWAP|BAR|gap_out_range|both|PYR_EOD:-1.05:롱 / WEDGE_3PUSH|LIM_VWAP|BAR|gap_out_range|both|TP5_EOD:-1.05:롱 / WEDGE_3PUSH|LIM_VWAP|BAR|gap>=1%|both|PYR_TRAIL:-1.05:롱 / WEDGE_3PUSH|MKT|BAR|gap_out_range|both|PYR_EOD:-1.05:롱
+2025-11-14,금,3.484,0.98,-5.94,4,WEDGE_3PUSH|LIM_VWAP|BAR|gap_out_range|both|PYR_EOD:+5.08:숏 / WEDGE_3PUSH|LIM_VWAP|BAR|gap_out_range|both|TP5_EOD:+3.14:숏 / WEDGE_3PUSH|LIM_VWAP|BAR|gap>=1%|both|PYR_TRAIL:+0.63:숏 / WEDGE_3PUSH|MKT|BAR|gap_out_range|both|PYR_EOD:+5.08:숏
+2025-11-17,월,-1.057,-0.07,-7.0,1,RED_TO_GREEN|MKT|BAR|rvol30<1|both|T30:-1.06:롱
+2025-11-18,화,-0.441,-0.52,-7.44,4,WEDGE_3PUSH|LIM_VWAP|BAR|gap_out_range|both|PYR_EOD:-1.10:숏 / WEDGE_3PUSH|LIM_VWAP|BAR|gap_out_range|both|TP5_EOD:+1.52:숏 / WEDGE_3PUSH|LIM_VWAP|BAR|gap>=1%|both|PYR_TRAIL:-1.10:숏 / WEDGE_3PUSH|MKT|BAR|gap_out_range|both|PYR_EOD:-1.10:숏
+2025-11-19,수,0.06,-0.45,-7.38,2,WEDGE_3PUSH|LIM_VWAP|BAR|gap>=1%|both|PYR_TRAIL:+1.20:롱 / RED_TO_GREEN|MKT|BAR|rvol30<1|both|T30:-1.08:숏
+2025-11-24,월,-1.091,-1.55,-8.47,1,WEDGE_3PUSH|LIM_VWAP|BAR|gap>=1%|both|PYR_TRAIL:-1.09:숏
+2025-11-25,화,-1.064,-2.61,-9.53,1,WEDGE_3PUSH|LIM_VWAP|BAR|gap>=1%|both|PYR_TRAIL:-1.06:숏
+2025-12-01,월,0.276,-2.33,-9.26,2,RED_TO_GREEN|MKT|BAR|atr_hi|both|PYR_EOD:+0.47:롱 / RED_TO_GREEN|MKT|BAR|rvol30<1|both|T30:+0.09:롱
+2025-12-05,금,-1.116,-3.45,-10.37,2,AVBR_WK15|LIM-0.1%|BAR|prev_down|both|PYR_EOD:-1.16:롱 / WEDGE_3PUSH|LIM_VWAP|BAR|gap_out_range|both|PYR_EOD:-1.07:롱
+2025-12-10,수,-1.124,-4.57,-11.5,1,RED_TO_GREEN|MKT|BAR|rvol30<1|both|T30:-1.12:롱
+2025-12-15,월,-1.081,-5.66,-12.58,2,AVBR_WK15|LIM-0.1%|BAR|prev_down|both|PYR_EOD:-1.11:숏 / RED_TO_GREEN|MKT|BAR|rvol30<1|both|T30:-1.05:숏
+2025-12-16,화,-1.079,-6.73,-13.66,1,AVBR_WK15|LIM-0.1%|BAR|prev_down|both|PYR_EOD:-1.08:숏
+2025-12-17,수,2.726,-4.01,-10.93,1,RED_TO_GREEN|MKT|BAR|rvol30<1|both|T30:+2.73:숏
+2025-12-23,화,0.816,-3.19,-10.11,2,RED_TO_GREEN|MKT|BAR|atr_hi|both|PYR_EOD:+1.83:롱 / RED_TO_GREEN|MKT|BAR|rvol30<1|both|T30:-0.20:롱
+2025-12-26,금,-0.333,-3.53,-10.45,2,WEDGE_3PUSH|LIM_VWAP|BAR|gap_out_range|both|PYR_EOD:+0.43:숏 / RED_TO_GREEN|MKT|BAR|rvol30<1|both|T30:-1.10:숏
+2025-12-30,화,0.045,-3.48,-10.4,1,RED_TO_GREEN|MKT|BAR|rvol30<1|both|T30:+0.05:숏
+2026-01-12,월,1.972,-1.51,-8.43,4,RED_TO_GREEN|LIM-0.1%|BAR|rvol30<1|both|PYR_EOD:+2.40:롱 / RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:+1.83:롱 / RED_TO_GREEN|MKT|BAR|gap_in_range|both|PYR_EOD:+1.83:롱 / RED_TO_GREEN|MKT|BAR|rvol30<1|both|PYR_TRAIL:+1.83:롱
+2026-01-20,화,-1.16,-2.67,-9.59,4,RED_TO_GREEN|LIM-0.1%|BAR|rvol30<1|both|PYR_EOD:-1.16:롱 / RED_TO_GREEN|MKT|BAR|atr_hi|both|PYR_EOD:-1.16:롱 / RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:-1.16:롱 / RED_TO_GREEN|MKT|BAR|rvol30<1|both|PYR_TRAIL:-1.16:롱
+2026-01-22,목,-1.046,-3.71,-10.64,2,RED_TO_GREEN|MKT|BAR|atr_hi|both|PYR_EOD:-1.05:숏 / RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:-1.05:숏
+2026-02-05,목,-1.051,-4.76,-11.69,3,RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:-1.00:롱 / RED_TO_GREEN|LIM-0.1%|BAR|all|both|PYR_EOD:-1.08:롱 / RED_TO_GREEN|LIM-0.1%|BAR|not_earn_react|both|PYR_EOD:-1.08:롱
+2026-02-10,화,-1.097,-5.86,-12.78,5,RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:-1.09:숏 / RED_TO_GREEN|MKT|BAR|rvol30<1|both|PYR_TRAIL:-1.09:숏 / RED_TO_GREEN|LIM-0.1%|BAR|all|both|PYR_EOD:-1.10:숏 / RED_TO_GREEN|LIM-0.1%|BAR|not_earn_react|both|PYR_EOD:-1.10:숏 / RED_TO_GREEN|MKT|BAR|rvol30<1|both|PYR_EOD:-1.09:숏
+2026-02-12,목,7.176,1.31,-5.61,5,RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:+7.27:숏 / RED_TO_GREEN|MKT|BAR|rvol30<1|both|PYR_TRAIL:+5.46:숏 / RED_TO_GREEN|LIM-0.1%|BAR|all|both|PYR_EOD:+7.94:숏 / RED_TO_GREEN|LIM-0.1%|BAR|not_earn_react|both|PYR_EOD:+7.94:숏 / RED_TO_GREEN|MKT|BAR|rvol30<1|both|PYR_EOD:+7.27:숏
+2026-02-17,화,-1.048,0.27,-6.66,3,RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:-1.05:롱 / RED_TO_GREEN|LIM-0.1%|BAR|all|both|PYR_EOD:-1.05:롱 / RED_TO_GREEN|LIM-0.1%|BAR|not_earn_react|both|PYR_EOD:-1.05:롱
+2026-03-05,목,-0.655,-0.39,-7.31,4,RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:-1.12:롱 / RED_TO_GREEN|LIM-0.1%|BAR|all|both|PYR_EOD:-1.14:롱 / RED_TO_GREEN|MKT|BAR|all|both|PYR_TRAIL:-1.12:롱 / HOD|LIM-0.1%|BAR|dow_ex_mon_fri|both|PYR_EOD:+0.77:숏
+2026-03-09,월,22.83,22.44,0.0,4,RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:+25.40:롱 / RED_TO_GREEN|LIM-0.1%|BAR|all|both|PYR_EOD:+29.76:롱 / RED_TO_GREEN|LIM-0.1%|BAR|not_earn_react|both|PYR_EOD:+29.76:롱 / RED_TO_GREEN|MKT|BAR|all|both|PYR_TRAIL:+6.40:롱
+2026-03-10,화,-1.16,21.28,-1.16,1,HOD|LIM-0.1%|BAR|dow_ex_mon_fri|both|PYR_EOD:-1.16:롱
+2026-03-12,목,-1.16,20.12,-2.32,1,HOD|LIM-0.1%|BAR|dow_ex_mon_fri|both|PYR_EOD:-1.16:숏
+2026-03-13,금,-1.16,18.96,-3.48,4,RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:-1.16:숏 / RED_TO_GREEN|LIM-0.1%|BAR|all|both|PYR_EOD:-1.16:숏 / RED_TO_GREEN|LIM-0.1%|BAR|not_earn_react|both|PYR_EOD:-1.16:숏 / RED_TO_GREEN|MKT|BAR|all|both|PYR_TRAIL:-1.16:숏
+2026-03-17,화,-1.421,17.54,-4.9,5,RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:-1.14:숏 / RED_TO_GREEN|LIM-0.1%|BAR|all|both|PYR_EOD:-1.16:숏 / RED_TO_GREEN|LIM-0.1%|BAR|not_earn_react|both|PYR_EOD:-1.16:숏 / RED_TO_GREEN|MKT|BAR|all|both|PYR_TRAIL:-1.14:숏 / HOD|LIM-0.1%|BAR|dow_ex_mon_fri|both|PYR_EOD:-2.50:숏
+2026-03-18,수,-1.093,16.45,-5.99,5,RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:-1.08:숏 / RED_TO_GREEN|LIM-0.1%|BAR|all|both|PYR_EOD:-1.09:숏 / RED_TO_GREEN|LIM-0.1%|BAR|not_earn_react|both|PYR_EOD:-1.09:숏 / RED_TO_GREEN|MKT|BAR|all|both|PYR_TRAIL:-1.08:숏 / HOD|LIM-0.1%|BAR|dow_ex_mon_fri|both|PYR_EOD:-1.12:롱
+2026-03-19,목,-0.51,15.94,-6.5,3,RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:-1.10:롱 / RED_TO_GREEN|MKT|BAR|all|both|PYR_TRAIL:+0.64:롱 / HOD|LIM-0.1%|BAR|dow_ex_mon_fri|both|PYR_EOD:-1.07:롱
+2026-03-24,화,-1.267,14.67,-7.77,5,RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:-1.08:롱 / RED_TO_GREEN|LIM-0.1%|BAR|all|both|PYR_EOD:-1.08:롱 / RED_TO_GREEN|LIM-0.1%|BAR|not_earn_react|both|PYR_EOD:-1.08:롱 / RED_TO_GREEN|MKT|BAR|all|both|PYR_TRAIL:-1.08:롱 / HOD|LIM-0.1%|BAR|dow_ex_mon_fri|both|PYR_EOD:-2.02:롱
+2026-03-26,목,5.143,19.82,-2.63,1,HOD|LIM-0.1%|BAR|dow_ex_mon_fri|both|PYR_EOD:+5.14:숏
+2026-04-07,화,-1.063,18.75,-3.69,5,RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:-1.07:롱 / RED_TO_GREEN|MKT|BAR|not_earn_react|both|PYR_EOD:-1.07:롱 / D001|LIM-0.1%|BAR2|gap_in_range|both|PYR_EOD:-1.05:숏 / RED_TO_GREEN|MKT|BAR|all|both|EOD:-1.07:롱 / D001|LIM-0.1%|BAR3|gap_in_range|both|PYR_EOD:-1.05:숏
+2026-04-13,월,2.589,21.34,-1.1,5,RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:-2.98:롱 / RED_TO_GREEN|MKT|BAR|not_earn_react|both|PYR_EOD:-2.98:롱 / D001|LIM-0.1%|BAR2|gap_in_range|both|PYR_EOD:+4.87:롱 / RED_TO_GREEN|MKT|BAR|all|both|EOD:+9.17:롱 / D001|LIM-0.1%|BAR3|gap_in_range|both|PYR_EOD:+4.87:롱
+2026-04-15,수,-1.089,20.25,-2.19,3,RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:-1.09:롱 / RED_TO_GREEN|MKT|BAR|not_earn_react|both|PYR_EOD:-1.09:롱 / RED_TO_GREEN|MKT|BAR|all|both|EOD:-1.09:롱
+2026-04-16,목,3.528,23.78,0.0,3,RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:+3.82:롱 / RED_TO_GREEN|MKT|BAR|not_earn_react|both|PYR_EOD:+3.82:롱 / RED_TO_GREEN|MKT|BAR|all|both|EOD:+2.94:롱
+2026-04-20,월,-1.498,22.28,-1.5,3,RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:-1.71:숏 / RED_TO_GREEN|MKT|BAR|not_earn_react|both|PYR_EOD:-1.71:숏 / RED_TO_GREEN|MKT|BAR|all|both|EOD:-1.08:숏
+2026-04-27,월,-1.107,21.18,-2.6,2,D001|LIM-0.1%|BAR2|gap_in_range|both|PYR_EOD:-1.11:숏 / D001|LIM-0.1%|BAR3|gap_in_range|both|PYR_EOD:-1.11:숏
+2026-04-29,수,-1.053,20.12,-3.66,2,D001|LIM-0.1%|BAR2|gap_in_range|both|PYR_EOD:-1.05:롱 / D001|LIM-0.1%|BAR3|gap_in_range|both|PYR_EOD:-1.05:롱
+2026-04-30,목,-1.051,19.07,-4.71,3,RED_TO_GREEN|MKT|BAR|all|both|PYR_EOD:-1.05:숏 / RED_TO_GREEN|MKT|BAR|not_earn_react|both|PYR_EOD:-1.05:숏 / RED_TO_GREEN|MKT|BAR|all|both|EOD:-1.05:숏
+2026-05-01,금,1.498,20.57,-3.21,2,D001|LIM-0.1%|BAR2|gap_in_range|both|PYR_EOD:+1.50:롱 / D001|LIM-0.1%|BAR3|gap_in_range|both|PYR_EOD:+1.50:롱
+2026-05-11,월,3.908,24.48,0.0,2,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:+3.91:롱 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:+3.91:롱
+2026-05-15,금,-1.078,23.4,-1.08,1,H2_L2|LIM_VWAP|BAR|move30>=1.5%|both|PYR_EOD:-1.08:숏
+2026-05-19,화,-1.16,22.24,-2.24,3,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-1.16:롱 / H2_L2|LIM_VWAP|BAR|move30>=1.5%|both|PYR_EOD:-1.16:롱 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:-1.16:롱
+2026-05-26,화,-1.135,21.1,-3.37,1,H2_L2|LIM_VWAP|BAR|move30>=1.5%|both|PYR_EOD:-1.14:숏
+2026-06-03,수,-1.053,20.05,-4.43,1,D001|LIM-0.1%|FIX1.5|gap>=1%|regime50|PYR_EOD:-1.05:롱
+2026-06-05,금,13.645,33.7,0.0,1,H2_L2|LIM_VWAP|BAR|move30>=1.5%|both|PYR_EOD:+13.65:숏
+2026-06-10,수,-2.753,30.94,-2.75,4,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-3.32:롱 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:-3.32:롱 / H2_L2|LIM_VWAP|BAR|move30>=1.5%|both|PYR_EOD:-3.32:롱 / D001|LIM-0.1%|FIX1.5|gap>=1%|regime50|PYR_EOD:-1.05:롱
+2026-06-12,금,-1.053,29.89,-3.81,1,D001|LIM-0.1%|FIX1.5|gap>=1%|regime50|PYR_EOD:-1.05:롱
+2026-06-15,월,4.097,33.99,0.0,4,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:+4.97:롱 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:+4.97:롱 / H2_L2|LIM_VWAP|BAR|gap_out_range|both|PYR_EOD:+4.97:롱 / D001|LIM-0.1%|FIX1.5|gap>=1%|regime50|PYR_EOD:+1.49:롱
+2026-06-17,수,-2.902,31.08,-2.9,3,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-2.90:롱 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:-2.90:롱 / H2_L2|LIM_VWAP|BAR|move30>=1.5%|both|PYR_EOD:-2.90:롱
+2026-06-18,목,-1.107,29.98,-4.01,1,D001|LIM-0.1%|FIX1.5|gap>=1%|regime50|PYR_EOD:-1.11:롱
+2026-06-22,월,-1.106,28.87,-5.12,3,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-1.11:롱 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:-1.11:롱 / H2_L2|LIM_VWAP|BAR|gap_out_range|both|PYR_EOD:-1.11:롱
+2026-06-24,수,-1.656,27.21,-6.77,1,H2_L2|LIM_VWAP|BAR|move30>=1.5%|both|PYR_EOD:-1.66:숏
+2026-06-26,금,-1.312,25.9,-8.08,3,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-1.10:롱 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:-1.10:롱 / H2_L2|LIM_VWAP|BAR|gap_out_range|both|PYR_EOD:-1.74:숏
+2026-07-06,월,-1.16,24.74,-9.24,1,H2_L2|LIM_VWAP|BAR|move30>=1.5%|both|PYR_EOD:-1.16:롱
+2026-07-08,수,-1.103,23.64,-10.35,1,H2_L2|LIM_VWAP|BAR|move30>=1.5%|both|PYR_EOD:-1.10:롱
+2026-07-09,목,-1.16,22.48,-11.51,4,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|prev_up|both|PYR_EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|gap_out_range|both|PYR_EOD:-1.16:숏
+2026-07-10,금,-1.16,21.32,-12.67,4,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|move30>=1.5%|both|PYR_EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|gap_out_range|both|PYR_EOD:-1.16:숏
+2026-07-15,수,-1.058,20.26,-13.73,1,H2_L2|LIM_VWAP|BAR|move30>=1.5%|both|PYR_EOD:-1.06:롱
+2026-07-16,목,-3.32,16.94,-17.05,3,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-3.32:숏 / H2_L2|LIM_VWAP|BAR|move30>=1.5%|both|PYR_EOD:-3.32:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:-3.32:숏
+2026-07-20,월,10.069,27.01,-6.98,3,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:+10.07:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:+10.07:숏 / H2_L2|LIM_VWAP|BAR|prev_up|both|PYR_EOD:+10.07:숏
+2026-07-23,목,-1.126,25.88,-8.1,2,H2_L2|LIM_VWAP|BAR|move30>=1.5%|both|PYR_EOD:-1.13:롱 / H2_L2|LIM_VWAP|BAR|prev_up|both|PYR_EOD:-1.13:롱
+2026-07-24,금,-1.088,24.8,-9.19,4,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-1.09:숏 / H2_L2|LIM_VWAP|BAR|move30>=1.5%|both|PYR_EOD:-1.09:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:-1.09:숏 / H2_L2|LIM_VWAP|BAR|prev_up|both|PYR_EOD:-1.09:숏
+2026-07-27,월,2.649,27.45,-6.54,1,H2_L2|LIM_VWAP|BAR|move30>=1.5%|both|PYR_EOD:+2.65:롱
+2026-07-28,화,-2.264,25.18,-8.8,4,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-2.26:숏 / H2_L2|LIM_VWAP|BAR|move30>=1.5%|both|PYR_EOD:-2.26:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:-2.26:숏 / H2_L2|LIM_VWAP|BAR|gap_out_range|both|PYR_EOD:-2.26:숏
+2026-08-04,화,10.101,35.28,0.0,1,H2_L2|LIM_VWAP|BAR|prev_up|both|PYR_EOD:+10.10:롱
+2026-08-07,금,-1.16,34.12,-1.16,1,H2_L2|LIM_VWAP|BAR|prev_up|both|PYR_EOD:-1.16:롱
+2026-08-10,월,3.909,38.03,0.0,4,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:+4.91:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:+4.91:숏 / H2_L2|LIM_VWAP|BAR|all|regime50|EOD:+2.91:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|EOD:+2.91:숏
+2026-08-11,화,-1.155,36.88,-1.16,4,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|all|regime50|EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|EOD:-1.16:숏
+2026-08-14,금,-0.9,35.98,-2.05,5,H2_L2|LIM_VWAP|BAR|prev_up|both|PYR_EOD:-1.46:숏 / H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-1.46:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:-1.46:숏 / H2_L2|LIM_VWAP|BAR|all|regime50|EOD:-0.06:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|EOD:-0.06:숏
+2026-08-19,수,-1.129,34.85,-3.18,4,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-1.13:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:-1.13:숏 / H2_L2|LIM_VWAP|BAR|all|regime50|EOD:-1.13:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|EOD:-1.13:숏
+2026-08-20,목,-1.069,33.78,-4.25,4,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-1.07:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:-1.07:숏 / H2_L2|LIM_VWAP|BAR|all|regime50|EOD:-1.07:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|EOD:-1.07:숏
+2026-08-27,목,-1.16,32.62,-5.41,1,H2_L2|LIM_VWAP|BAR|prev_up|both|PYR_EOD:-1.16:롱
+2026-08-28,금,11.82,44.44,0.0,4,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:+15.03:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:+15.03:숏 / H2_L2|LIM_VWAP|BAR|all|regime50|EOD:+8.61:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|EOD:+8.61:숏
+2026-08-31,월,-0.667,43.77,-0.67,4,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-1.89:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:-1.89:숏 / H2_L2|LIM_VWAP|BAR|all|regime50|EOD:+0.56:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|EOD:+0.56:숏
+2026-09-03,목,-1.092,42.68,-1.76,4,H2_L2|LIM_VWAP|BAR|prev_up|both|PYR_EOD:-1.09:숏 / H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-1.09:숏 / H2_L2|LIM_VWAP|BAR|gap>=1%|regime50|PYR_EOD:-1.09:숏 / H2_L2|LIM_VWAP|BAR|all|regime50|EOD:-1.09:숏
+2026-09-04,금,-1.16,41.52,-2.92,1,H2_L2|LIM_VWAP|BAR|prev_up|both|PYR_EOD:-1.16:롱
+2026-09-08,화,1.909,43.43,-1.01,5,H2_L2|LIM_VWAP|BAR|prev_up|both|PYR_EOD:+1.93:숏 / H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:+1.93:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:+1.93:숏 / H2_L2|LIM_VWAP|BAR|gap>=1%|regime50|PYR_EOD:+1.93:숏 / H2_L2|LIM_VWAP|BAR|all|regime50|EOD:+1.81:숏
+2026-09-09,수,-1.16,42.27,-2.17,4,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|gap>=1%|regime50|PYR_EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|all|regime50|EOD:-1.16:숏
+2026-09-10,목,-1.16,41.11,-3.33,5,H2_L2|LIM_VWAP|BAR|prev_up|both|PYR_EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|gap>=1%|regime50|PYR_EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|all|regime50|EOD:-1.16:숏
+2026-09-16,수,-1.16,39.95,-4.49,4,H2_L2|LIM_VWAP|BAR|all|regime50|PYR_EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|not_earn_react|regime50|PYR_EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|gap>=1%|regime50|PYR_EOD:-1.16:숏 / H2_L2|LIM_VWAP|BAR|all|regime50|EOD:-1.16:숏
+2026-09-18,금,-1.16,38.79,-5.65,1,H2_L2|LIM_VWAP|BAR|prev_up|both|PYR_EOD:-1.16:롱

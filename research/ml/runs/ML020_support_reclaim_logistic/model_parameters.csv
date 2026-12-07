@@ -1,0 +1,14 @@
+﻿parameter,value
+train_events,46
+target_first_rate,0.06521739130434782
+mean_R_target_first,1.9680000000000015
+mean_R_other,-0.2807836740297401
+break_even_probability,0.1248602421266184
+alpha,10.0
+weight_touch_count,-0.17961789446912005
+weight_bars_after_touch,-0.15392628487735105
+weight_reclaim_pct,0.30630216564178053
+weight_ret30_soxx,0.08611703905960692
+weight_vwap_dist_soxx,0.01985962534103754
+weight_log_volume_multiple,0.15921346541760006
+weight_bull_body_ratio,-0.09436003780486404

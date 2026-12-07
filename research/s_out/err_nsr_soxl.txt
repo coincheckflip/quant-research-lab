@@ -1,0 +1,2 @@
+/home/user/soxl-research/research/tools/n_search.py:357: RuntimeWarning: Mean of empty slice
+  mean = np.nanmean(sub, 0)

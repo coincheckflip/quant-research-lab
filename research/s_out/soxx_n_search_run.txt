@@ -1,0 +1,5 @@
+prep 14 s 500 days
+R 15 s
+rand 0 9678
+rand 1 9678
+rand 2 9678

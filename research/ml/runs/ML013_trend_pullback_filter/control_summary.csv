@@ -1,0 +1,3 @@
+﻿period,model,target_added_n,replications,random_median_added_sum_R,random_q95_added_sum_R,random_at_least_model_share
+validation,extended26_q0.975,124,500,-1.3555369916547613,14.58829965969668,0.096
+holdout,extended26_q0.975,87,500,-3.291348215754674,10.654576852388816,0.504

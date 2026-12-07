@@ -1,0 +1,14 @@
+.env
+*.env
+*token*
+__pycache__/
+research/STOP
+research/runner.log
+research/_cache/
+
+.env
+*.env
+bitget.env
+toss_data/
+*.pkl
+__pycache__/

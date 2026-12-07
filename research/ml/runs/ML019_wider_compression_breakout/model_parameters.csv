@@ -1,0 +1,13 @@
+﻿parameter,value
+candidate_events_train,112
+target_first_rate_train,0.10714285714285714
+mean_R_target_first_train,1.9680000000000006
+mean_R_other_train,-0.09398469503641228
+break_even_probability,0.04557972484599484
+logistic_alpha,10.0
+weight_compression_ratio,0.1202436280442646
+weight_direction15,0.36176335332543436
+weight_break_distance,0.046340822170942646
+weight_log_volume_multiple,0.049994134577046594
+weight_side_vwap_dist,0.13908257171135055
+weight_side_clv30,0.1460925278502552

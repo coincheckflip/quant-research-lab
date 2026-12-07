@@ -1,0 +1,4 @@
+v7 soxx rc=0 17:24:13
+v7 soxl rc=0 17:24:15
+rand7 soxx rc=0 17:25:50
+rand7 soxl rc=0 17:25:55

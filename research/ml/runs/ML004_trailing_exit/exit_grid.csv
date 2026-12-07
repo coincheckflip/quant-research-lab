@@ -1,0 +1,6 @@
+﻿policy,trail_distance,fixed_target,activation_close_move,hard_stop,horizon_min
+target5,,0.05,0.02,0.025,150
+be2_target5,0.0,0.05,0.02,0.025,150
+trail1p5_at2,0.015,,0.02,0.025,150
+trail2_at2,0.02,,0.02,0.025,150
+trail3_at2,0.03,,0.02,0.025,150
